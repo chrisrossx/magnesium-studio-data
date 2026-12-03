@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "b13860a8-ad6c-4da3-9133-e5f82fded8b2",
+  "created_at": "2026-12-03T22:49:35.968201Z",
+  "updated_at": "2026-12-03T22:55:45.788698Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "af86b7a6-2fe8-4be4-ad10-55fe109dded5",
+  "subcategory_id": "9a0bbb28-a9cc-409f-bfc4-928df5995724",
+  "statement": "<u>It was</u> raining yesterday.",
+  "image_asset_id": "fa5bf7ff-9ae5-4429-a8f4-c540431bb829",
+  "sort_order": 2,
+  "word_choice": [
+    "It was",
+    "Am I",
+    "She had"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

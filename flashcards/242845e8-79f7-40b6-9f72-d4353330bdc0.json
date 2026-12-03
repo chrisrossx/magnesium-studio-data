@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "242845e8-79f7-40b6-9f72-d4353330bdc0",
+  "created_at": "2026-12-03T22:49:35.804602Z",
+  "updated_at": "2026-12-03T22:53:03.463209Z",
+  "grammar_type_id": "34a4bdd3-b14f-4d29-b49d-ecebe931bacf",
+  "category_id": "a76c0f7d-b66a-4ead-a0ff-f0b78f786f7f",
+  "subcategory_id": "7c99b410-0a93-4705-bddf-7b7bcdd47f72",
+  "statement": "<u>She</u> is talking on the phone.",
+  "image_asset_id": "50c00736-92af-4799-9cb7-7b2aa78e3191",
+  "sort_order": 10,
+  "word_choice": [
+    "She",
+    "I",
+    "They"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

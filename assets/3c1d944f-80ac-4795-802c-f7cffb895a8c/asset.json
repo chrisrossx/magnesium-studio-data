@@ -1,0 +1,26 @@
+{
+  "schema_version": 5,
+  "id": "3c1d944f-80ac-4795-802c-f7cffb895a8c",
+  "created_at": "2026-12-03T22:49:35.205165Z",
+  "updated_at": "2026-12-03T22:49:35.205165Z",
+  "title": "i_am_listening_to_music",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "i_am_listening_to_music.webp",
+  "media": {
+    "mime_type": "image/webp",
+    "format": "webp",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 24888,
+    "sha256": "179950771386c76cb0103feca2f569271411ab8e9a792d432680ee9b320ef127",
+    "color_profile": null,
+    "exif": {}
+  }
+}

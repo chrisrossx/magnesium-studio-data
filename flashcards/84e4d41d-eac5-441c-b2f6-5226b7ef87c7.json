@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "84e4d41d-eac5-441c-b2f6-5226b7ef87c7",
+  "created_at": "2026-12-03T22:49:36.338169Z",
+  "updated_at": "2026-12-03T22:59:59.399230Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "29f1cdaf-9e20-4e12-ba08-bbb9f99fff38",
+  "statement": "You <u>are doing</u> a good job.",
+  "image_asset_id": "1abcfb59-e09b-4c61-bcb2-9a829cff862f",
+  "sort_order": 5,
+  "word_choice": [
+    "are doing",
+    "is doing",
+    "am doing"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

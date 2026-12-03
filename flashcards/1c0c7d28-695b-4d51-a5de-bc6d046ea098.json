@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "1c0c7d28-695b-4d51-a5de-bc6d046ea098",
+  "created_at": "2026-12-03T22:49:36.336182Z",
+  "updated_at": "2026-12-03T22:59:59.387666Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "29f1cdaf-9e20-4e12-ba08-bbb9f99fff38",
+  "statement": "You <u>are working</u> hard.",
+  "image_asset_id": "eacb4fbf-7d60-482c-b734-37f1c8ba23cd",
+  "sort_order": 4,
+  "word_choice": [
+    "are working",
+    "is working",
+    "am working"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

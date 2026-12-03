@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "13c0e3e7-a6d1-4392-af3d-e00df0b8f907",
+  "created_at": "2026-12-03T22:49:36.245150Z",
+  "updated_at": "2026-12-03T22:59:10.669506Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "a8590b06-603a-41ef-afa2-d4742e50a9de",
+  "statement": "It <u>is beeping</u>.",
+  "image_asset_id": "fec4735b-4f48-4561-bd0f-b95b37636c95",
+  "sort_order": 9,
+  "word_choice": [
+    "is beeping",
+    "am beeping",
+    "are beeping"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "9d089ee7-acf3-4d94-9c65-b09d8a5306c6",
+  "created_at": "2026-12-03T22:49:36.275300Z",
+  "updated_at": "2026-12-03T22:59:40.740666Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "ef402991-18e8-4b1e-b96f-700c52d2d062",
+  "statement": "They <u>are planting</u> flowers in the garden.",
+  "image_asset_id": "0c7b0d2e-8d28-4ab5-8867-94e74e16d877",
+  "sort_order": 0,
+  "word_choice": [
+    "are planting",
+    "is planting",
+    "am planting"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "e88d7ea0-7f33-4502-9b8e-bf2afa700b9e",
+  "created_at": "2026-12-03T22:49:35.792176Z",
+  "updated_at": "2026-12-03T22:53:03.483835Z",
+  "grammar_type_id": "34a4bdd3-b14f-4d29-b49d-ecebe931bacf",
+  "category_id": "a76c0f7d-b66a-4ead-a0ff-f0b78f786f7f",
+  "subcategory_id": "7c99b410-0a93-4705-bddf-7b7bcdd47f72",
+  "statement": "<u>She</u> is playing.",
+  "image_asset_id": "7c4d4ef3-ad5e-4dee-a93a-99481bd839b6",
+  "sort_order": 4,
+  "word_choice": [
+    "She",
+    "He",
+    "They"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

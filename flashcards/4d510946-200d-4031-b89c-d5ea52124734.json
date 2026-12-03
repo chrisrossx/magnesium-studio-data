@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "4d510946-200d-4031-b89c-d5ea52124734",
+  "created_at": "2026-12-03T22:49:36.329766Z",
+  "updated_at": "2026-12-03T22:59:59.392563Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "29f1cdaf-9e20-4e12-ba08-bbb9f99fff38",
+  "statement": "You <u>are sitting</u> in your chair.",
+  "image_asset_id": "c5e267e5-28fb-457f-b7ab-bfab57b171e6",
+  "sort_order": 1,
+  "word_choice": [
+    "are sitting",
+    "is sitting",
+    "am sitting"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

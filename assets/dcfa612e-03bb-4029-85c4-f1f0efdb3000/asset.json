@@ -1,0 +1,26 @@
+{
+  "schema_version": 5,
+  "id": "dcfa612e-03bb-4029-85c4-f1f0efdb3000",
+  "created_at": "2026-12-03T22:49:35.252906Z",
+  "updated_at": "2026-12-03T22:49:35.252906Z",
+  "title": "pronouns_i_005",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "pronouns_i_005.webp",
+  "media": {
+    "mime_type": "image/webp",
+    "format": "webp",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 27896,
+    "sha256": "70e586149fc1fb8ef37e2baa46c78606cfeadcf9e20ac55a0454353e48fd6a2f",
+    "color_profile": null,
+    "exif": {}
+  }
+}

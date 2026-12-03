@@ -1,0 +1,10 @@
+{
+  "schema_version": 5,
+  "id": "9adcbc18-e787-44b0-bbe7-c628846b665c",
+  "created_at": "2026-12-03T22:49:35.726161Z",
+  "updated_at": "2026-12-03T22:58:06.944128Z",
+  "name": "She/He/It Has",
+  "parent_id": "6e173454-2bf7-4e07-809e-501478ad7965",
+  "image_asset_id": "5f8c9623-c9f6-4969-b63d-b46af135dbff",
+  "sort_order": 1
+}

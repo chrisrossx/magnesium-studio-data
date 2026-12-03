@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "a6e9a0c3-4f13-46a3-a0f5-f89e7c888532",
+  "created_at": "2026-12-03T22:49:35.759714Z",
+  "updated_at": "2026-12-03T22:49:35.759714Z",
+  "grammar_type_id": "34a4bdd3-b14f-4d29-b49d-ecebe931bacf",
+  "category_id": "a76c0f7d-b66a-4ead-a0ff-f0b78f786f7f",
+  "subcategory_id": "731ba7ec-c880-4d6c-99d0-1d53df9db641",
+  "statement": "<u>He</u> is eating.",
+  "image_asset_id": "8b96d39d-10f0-400b-ae2f-1df17388286f",
+  "sort_order": 0,
+  "word_choice": [
+    "He",
+    "It",
+    "They"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

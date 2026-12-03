@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "c0e66e3f-67a1-4920-a951-a066e8831584",
+  "created_at": "2026-12-03T22:49:36.222133Z",
+  "updated_at": "2026-12-03T22:59:04.635128Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "4c22e81a-0f92-4b06-9580-84beafdf4b47",
+  "statement": "He <u>is climbing</u> to the top.",
+  "image_asset_id": "4b0f1e82-fe9e-4bae-8e79-526351ff6a61",
+  "sort_order": 10,
+  "word_choice": [
+    "is climbing",
+    "am climbing",
+    "are climbing"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

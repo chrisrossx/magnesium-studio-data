@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "1510d5cc-c25a-4de9-b0fc-9591d7a9c5e7",
+  "created_at": "2026-12-03T22:49:36.126421Z",
+  "updated_at": "2026-12-03T22:57:13.804149Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "7f79cd2a-093b-48f1-80ad-558a275ac48e",
+  "subcategory_id": "e3d5ad04-4716-4341-8570-c279e47db348",
+  "statement": "<u>Does it</u> wiggle when it dances?",
+  "image_asset_id": "cea86258-8c96-4067-affa-a5c1f0cad0ee",
+  "sort_order": 2,
+  "word_choice": [
+    "Does it",
+    "Is he",
+    "They had"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "c7f0d13c-54c1-4b28-8bfd-8c8ce88a5333",
+  "created_at": "2026-12-03T22:49:36.050252Z",
+  "updated_at": "2026-12-03T22:56:36.934190Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "6e173454-2bf7-4e07-809e-501478ad7965",
+  "subcategory_id": "9adcbc18-e787-44b0-bbe7-c628846b665c",
+  "statement": "<u>Has she</u> played outside?",
+  "image_asset_id": "a752984a-c782-456f-880d-274621222844",
+  "sort_order": 4,
+  "word_choice": [
+    "Has she",
+    "I am",
+    "Do they"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

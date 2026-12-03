@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "853126cf-2589-427c-9d46-525ccf50c9fa",
+  "created_at": "2026-12-03T22:49:36.052378Z",
+  "updated_at": "2026-12-03T22:56:36.925508Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "6e173454-2bf7-4e07-809e-501478ad7965",
+  "subcategory_id": "9adcbc18-e787-44b0-bbe7-c628846b665c",
+  "statement": "<u>He has</u> ridden his new skateboard.",
+  "image_asset_id": "09b7a1b6-b29f-44fe-bda8-0e0f0d145ffd",
+  "sort_order": 5,
+  "word_choice": [
+    "He has",
+    "We are",
+    "They did"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

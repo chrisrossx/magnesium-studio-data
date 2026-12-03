@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "f295a46f-339d-46a2-9d7b-780219d141f2",
+  "created_at": "2026-12-03T22:49:35.772138Z",
+  "updated_at": "2026-12-03T22:49:35.772138Z",
+  "grammar_type_id": "34a4bdd3-b14f-4d29-b49d-ecebe931bacf",
+  "category_id": "a76c0f7d-b66a-4ead-a0ff-f0b78f786f7f",
+  "subcategory_id": "731ba7ec-c880-4d6c-99d0-1d53df9db641",
+  "statement": "<u>He</u> is sad.",
+  "image_asset_id": "d7312430-ed0d-4046-88d3-338b3751b6ab",
+  "sort_order": 6,
+  "word_choice": [
+    "He",
+    "It",
+    "I"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

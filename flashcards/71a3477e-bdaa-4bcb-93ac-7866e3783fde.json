@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "71a3477e-bdaa-4bcb-93ac-7866e3783fde",
+  "created_at": "2026-12-03T22:49:35.902422Z",
+  "updated_at": "2026-12-03T22:49:35.902422Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "af86b7a6-2fe8-4be4-ad10-55fe109dded5",
+  "subcategory_id": "9154d1f5-1010-4172-b6ba-ac7ecea4291a",
+  "statement": "<u>I am</u> riding a bike.",
+  "image_asset_id": "8f3feb48-1099-47a4-95bd-5ca7e1883f56",
+  "sort_order": 8,
+  "word_choice": [
+    "I am",
+    "It was",
+    "He does"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

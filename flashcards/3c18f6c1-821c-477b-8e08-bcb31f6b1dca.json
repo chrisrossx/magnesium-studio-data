@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "3c18f6c1-821c-477b-8e08-bcb31f6b1dca",
+  "created_at": "2026-12-03T22:49:36.197987Z",
+  "updated_at": "2026-12-03T22:49:36.197987Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "c77b11cc-cc02-473e-86ca-631445501c06",
+  "statement": "I <u>am packing</u> my bag.",
+  "image_asset_id": "a56beb89-2aa0-4e6a-8b5d-9f2aac5754f8",
+  "sort_order": 11,
+  "word_choice": [
+    "am packing",
+    "is packing",
+    "are packing"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

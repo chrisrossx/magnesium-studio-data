@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "ccd4fd50-fcd3-487a-bd4d-f86cda6c7a4b",
+  "created_at": "2026-12-03T22:49:36.323259Z",
+  "updated_at": "2026-12-03T22:59:50.574730Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "0a79a98c-defd-4fb9-bd13-371050b0d912",
+  "statement": "We <u>are watching</u> a science movie.",
+  "image_asset_id": "198f94a3-caea-40f1-8dd2-ca22fe4c7130",
+  "sort_order": 10,
+  "word_choice": [
+    "are watching",
+    "is watching",
+    "am watching"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

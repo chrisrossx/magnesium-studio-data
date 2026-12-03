@@ -1,0 +1,10 @@
+{
+  "schema_version": 5,
+  "id": "c77b11cc-cc02-473e-86ca-631445501c06",
+  "created_at": "2026-12-03T22:49:35.736657Z",
+  "updated_at": "2026-12-03T22:49:35.736657Z",
+  "name": "I am",
+  "parent_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "image_asset_id": "826e3e2e-7593-4599-8fae-a749cddbdd24",
+  "sort_order": 0
+}

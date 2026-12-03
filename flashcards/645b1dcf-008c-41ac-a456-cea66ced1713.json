@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "645b1dcf-008c-41ac-a456-cea66ced1713",
+  "created_at": "2026-12-03T22:49:36.097287Z",
+  "updated_at": "2026-12-03T22:49:36.097287Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "7f79cd2a-093b-48f1-80ad-558a275ac48e",
+  "subcategory_id": "cd431368-a759-4798-a71b-a562deb3759a",
+  "statement": "<u>Do you</u> like this silly dance?",
+  "image_asset_id": "92747fc9-c3e5-450a-b83b-d45b879d1eef",
+  "sort_order": 1,
+  "word_choice": [
+    "Do you",
+    "It was",
+    "Has he"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

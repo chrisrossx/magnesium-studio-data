@@ -1,0 +1,26 @@
+{
+  "schema_version": 5,
+  "id": "c7172e5e-f38d-44a3-b431-57adc471dee5",
+  "created_at": "2026-12-03T22:49:34.284984Z",
+  "updated_at": "2026-12-03T22:49:34.284984Z",
+  "title": "she_does_004",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "she_does_004.webp",
+  "media": {
+    "mime_type": "image/webp",
+    "format": "webp",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 175724,
+    "sha256": "7581b8d9b0d37e9a3cd7c74d7962ffd531a48edb7176cd55a457456e1837c0e0",
+    "color_profile": null,
+    "exif": {}
+  }
+}

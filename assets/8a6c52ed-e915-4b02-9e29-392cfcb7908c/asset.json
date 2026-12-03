@@ -1,0 +1,26 @@
+{
+  "schema_version": 5,
+  "id": "8a6c52ed-e915-4b02-9e29-392cfcb7908c",
+  "created_at": "2026-12-03T22:49:34.121134Z",
+  "updated_at": "2026-12-03T22:49:34.121134Z",
+  "title": "you_were_003",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "you_were_003.webp",
+  "media": {
+    "mime_type": "image/webp",
+    "format": "webp",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 267670,
+    "sha256": "23cd00617d9d05caf75083526d984a34a223eaebd1583554f80672ece3944b3c",
+    "color_profile": null,
+    "exif": {}
+  }
+}

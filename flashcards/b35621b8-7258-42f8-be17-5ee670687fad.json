@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "b35621b8-7258-42f8-be17-5ee670687fad",
+  "created_at": "2026-12-03T22:49:36.350841Z",
+  "updated_at": "2026-12-03T22:59:59.401324Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "29f1cdaf-9e20-4e12-ba08-bbb9f99fff38",
+  "statement": "You <u>are growing</u> taller.",
+  "image_asset_id": "da50222b-850f-4986-8b08-a0e5899bb618",
+  "sort_order": 11,
+  "word_choice": [
+    "are growing",
+    "is growing",
+    "am growing"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "e8e874a5-ef26-48b1-9169-da9d31bc857a",
+  "created_at": "2026-12-03T22:49:35.904794Z",
+  "updated_at": "2026-12-03T22:49:35.904794Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "af86b7a6-2fe8-4be4-ad10-55fe109dded5",
+  "subcategory_id": "9154d1f5-1010-4172-b6ba-ac7ecea4291a",
+  "statement": "<u>I am</u> brushing my teeth.",
+  "image_asset_id": "e1602cde-e693-48ba-afa5-da143b937a52",
+  "sort_order": 9,
+  "word_choice": [
+    "I am",
+    "She has",
+    "They did"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 5,
+  "id": "6fefc692-39e4-4e12-9631-6fa406df609b",
+  "created_at": "2026-12-03T22:49:33.842192Z",
+  "updated_at": "2026-12-03T22:49:33.842192Z",
+  "title": "cmecbrand",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "cmecbrand.png",
+  "media": {
+    "mime_type": "image/png",
+    "format": "png",
+    "width": 454,
+    "height": 640,
+    "byte_size": 58351,
+    "sha256": "0248cc5e5e5ed5ee562e6f77720e48a84cfb44422ae25b3f8461692b3ad79ba6",
+    "color_profile": null,
+    "exif": {}
+  }
+}

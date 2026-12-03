@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "fc65fe1f-8607-438d-8d67-3de1a8cc70d1",
+  "created_at": "2026-12-03T22:49:36.017299Z",
+  "updated_at": "2026-12-03T22:49:36.017299Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "6e173454-2bf7-4e07-809e-501478ad7965",
+  "subcategory_id": "9db778ff-6da0-4893-a86b-bc284a70742b",
+  "statement": "<u>You have</u> drawn a picture.",
+  "image_asset_id": "5d44b144-8d7d-4960-b7d5-6d3fa8c2e0ad",
+  "sort_order": 1,
+  "word_choice": [
+    "You have",
+    "It was",
+    "He does"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

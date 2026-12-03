@@ -1,0 +1,26 @@
+{
+  "schema_version": 5,
+  "id": "074392e3-3c00-47b2-af0e-d03cc7f31884",
+  "created_at": "2026-12-03T22:49:34.843907Z",
+  "updated_at": "2026-12-03T22:49:34.843907Z",
+  "title": "present_progressives_it_is_003",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "present_progressives_it_is_003.webp",
+  "media": {
+    "mime_type": "image/webp",
+    "format": "webp",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 315684,
+    "sha256": "5d428df6b2f5f3a3a325c2429e1a26567e536cd712b0bd4828dd345112013e2e",
+    "color_profile": null,
+    "exif": {}
+  }
+}

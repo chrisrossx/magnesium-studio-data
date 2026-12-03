@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "82257466-4de4-4930-847d-2d34ba5cbf78",
+  "created_at": "2026-12-03T22:49:35.840191Z",
+  "updated_at": "2026-12-03T22:53:40.798188Z",
+  "grammar_type_id": "34a4bdd3-b14f-4d29-b49d-ecebe931bacf",
+  "category_id": "a76c0f7d-b66a-4ead-a0ff-f0b78f786f7f",
+  "subcategory_id": "f98e283d-8b1d-4e65-8c22-acb41e782f2a",
+  "statement": "<u>It</u> is cloudy.",
+  "image_asset_id": "6d04a303-4fb4-4c07-a715-a4b84befc958",
+  "sort_order": 3,
+  "word_choice": [
+    "It",
+    "She",
+    "I"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

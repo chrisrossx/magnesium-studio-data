@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "1d38a861-e5c1-417d-b53a-08112fbbeb41",
+  "created_at": "2026-12-03T22:49:36.446223Z",
+  "updated_at": "2026-12-03T23:00:22.275430Z",
+  "grammar_type_id": "d67eac31-a69f-47dd-abee-ec73effcc8cd",
+  "category_id": "086f787c-82d3-4334-bf1a-49a13e5bbe6c",
+  "subcategory_id": "822ebd6c-2126-4db2-ace8-5f23e015c709",
+  "statement": "Yesterday, he <u>slept</u> for ten hours.",
+  "image_asset_id": "5cb49add-44ed-43fa-9a7a-b07b19e0cd40",
+  "sort_order": 7,
+  "word_choice": [
+    "slept",
+    "sleep",
+    "broke"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

@@ -1,0 +1,10 @@
+{
+  "schema_version": 5,
+  "id": "f95ebac4-1798-4c18-b243-07e863ef98d6",
+  "created_at": "2026-12-03T22:49:35.755340Z",
+  "updated_at": "2026-12-03T22:49:35.755340Z",
+  "name": "Regular Past Tense",
+  "parent_id": "086f787c-82d3-4334-bf1a-49a13e5bbe6c",
+  "image_asset_id": "47d63e70-97dd-4cf6-8e8d-296348341c05",
+  "sort_order": 0
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "97388232-0140-4fa8-9460-e6ac8bf9b6df",
+  "created_at": "2026-12-03T22:49:36.091048Z",
+  "updated_at": "2026-12-03T22:56:48.447595Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "6e173454-2bf7-4e07-809e-501478ad7965",
+  "subcategory_id": "10b94b8d-bdb4-4832-a6f1-ba73944a709b",
+  "statement": "<u>I had</u> finished my homework before dinner.",
+  "image_asset_id": "4a2c46f1-68b9-4517-8626-318c6f010a18",
+  "sort_order": 10,
+  "word_choice": [
+    "I had",
+    "Did you",
+    "She was"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

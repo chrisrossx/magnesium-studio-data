@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "15ca18e8-0773-4968-a26f-ecb4c23b2a70",
+  "created_at": "2026-12-03T22:49:35.764064Z",
+  "updated_at": "2026-12-03T22:49:35.764064Z",
+  "grammar_type_id": "34a4bdd3-b14f-4d29-b49d-ecebe931bacf",
+  "category_id": "a76c0f7d-b66a-4ead-a0ff-f0b78f786f7f",
+  "subcategory_id": "731ba7ec-c880-4d6c-99d0-1d53df9db641",
+  "statement": "<u>He</u> is painting.",
+  "image_asset_id": "af19141c-b693-44a6-940e-783b62b7f6e6",
+  "sort_order": 2,
+  "word_choice": [
+    "He",
+    "I",
+    "They"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

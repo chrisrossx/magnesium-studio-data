@@ -1,0 +1,26 @@
+{
+  "schema_version": 5,
+  "id": "405262b9-0e6d-4fed-9709-8361206b6a6b",
+  "created_at": "2026-12-03T22:49:34.672618Z",
+  "updated_at": "2026-12-03T22:49:34.672618Z",
+  "title": "plural_regular_003",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "plural_regular_003.webp",
+  "media": {
+    "mime_type": "image/webp",
+    "format": "webp",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 264652,
+    "sha256": "294eea2bce44a7544d36cb9d0004b68f94b9ea528593d8eb3b270466995fea2f",
+    "color_profile": null,
+    "exif": {}
+  }
+}

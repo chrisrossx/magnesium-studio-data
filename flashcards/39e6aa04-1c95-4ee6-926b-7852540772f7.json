@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "39e6aa04-1c95-4ee6-926b-7852540772f7",
+  "created_at": "2026-12-03T22:49:36.021743Z",
+  "updated_at": "2026-12-03T22:49:36.021743Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "6e173454-2bf7-4e07-809e-501478ad7965",
+  "subcategory_id": "9db778ff-6da0-4893-a86b-bc284a70742b",
+  "statement": "<u>Have you</u> played this game before?",
+  "image_asset_id": "5f86da14-afb4-4ad8-8240-4e47e374cf64",
+  "sort_order": 3,
+  "word_choice": [
+    "Have you",
+    "She is",
+    "Were we"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

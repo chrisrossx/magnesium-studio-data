@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "d1eebced-d997-4282-803e-540a3c2959d9",
+  "created_at": "2026-12-03T22:49:36.104094Z",
+  "updated_at": "2026-12-03T22:49:36.104094Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "7f79cd2a-093b-48f1-80ad-558a275ac48e",
+  "subcategory_id": "cd431368-a759-4798-a71b-a562deb3759a",
+  "statement": "<u>Do you</u> want to build a fort?",
+  "image_asset_id": "1c4db8d8-61f2-4b35-920c-eeb6e8d516bd",
+  "sort_order": 4,
+  "word_choice": [
+    "Do you",
+    "They have",
+    "Was I"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

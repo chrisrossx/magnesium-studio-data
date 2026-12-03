@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "b80f198c-196c-4e67-b258-d67a2fd8cdf8",
+  "created_at": "2026-12-03T22:49:35.947021Z",
+  "updated_at": "2026-12-03T22:55:27.578279Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "af86b7a6-2fe8-4be4-ad10-55fe109dded5",
+  "subcategory_id": "72ff73da-47eb-4992-810a-c40413276dd3",
+  "statement": "<u>Are we</u> going to the playground?",
+  "image_asset_id": "d3913987-2562-4cc5-ae72-f8633364b6f5",
+  "sort_order": 4,
+  "word_choice": [
+    "Are we",
+    "I have",
+    "Does he"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

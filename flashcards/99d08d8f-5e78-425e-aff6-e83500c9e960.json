@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "99d08d8f-5e78-425e-aff6-e83500c9e960",
+  "created_at": "2026-12-03T22:49:36.406905Z",
+  "updated_at": "2026-12-03T22:49:36.406905Z",
+  "grammar_type_id": "d67eac31-a69f-47dd-abee-ec73effcc8cd",
+  "category_id": "086f787c-82d3-4334-bf1a-49a13e5bbe6c",
+  "subcategory_id": "f95ebac4-1798-4c18-b243-07e863ef98d6",
+  "statement": "Yesterday, the children <u>played</u> soccer.",
+  "image_asset_id": "99cabebb-fcfd-4187-875b-9184baf8487d",
+  "sort_order": 1,
+  "word_choice": [
+    "played",
+    "plays",
+    "playing"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

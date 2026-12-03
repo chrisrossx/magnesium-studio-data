@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "b3867237-604a-4969-afb2-9bf6cb843c7e",
+  "created_at": "2026-12-03T22:49:35.846732Z",
+  "updated_at": "2026-12-03T22:53:40.802914Z",
+  "grammar_type_id": "34a4bdd3-b14f-4d29-b49d-ecebe931bacf",
+  "category_id": "a76c0f7d-b66a-4ead-a0ff-f0b78f786f7f",
+  "subcategory_id": "f98e283d-8b1d-4e65-8c22-acb41e782f2a",
+  "statement": "<u>It</u> is loud.",
+  "image_asset_id": "5ea5030f-00d2-4a09-a894-58a999f2e493",
+  "sort_order": 6,
+  "word_choice": [
+    "It",
+    "I",
+    "They"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

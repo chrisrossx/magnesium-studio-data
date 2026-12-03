@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "f5a27043-c3a2-4cce-b8ec-d2c818ffb67a",
+  "created_at": "2026-12-03T22:49:36.442148Z",
+  "updated_at": "2026-12-03T23:00:22.300884Z",
+  "grammar_type_id": "d67eac31-a69f-47dd-abee-ec73effcc8cd",
+  "category_id": "086f787c-82d3-4334-bf1a-49a13e5bbe6c",
+  "subcategory_id": "822ebd6c-2126-4db2-ace8-5f23e015c709",
+  "statement": "Yesterday, I <u>found</u> my keys.",
+  "image_asset_id": "fc2e7257-1ead-4175-9b20-e52acbb66e5e",
+  "sort_order": 5,
+  "word_choice": [
+    "found",
+    "drove",
+    "finding"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

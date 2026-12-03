@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "f229c4a7-026d-4285-a33a-3e6f8017c0c0",
+  "created_at": "2026-12-03T22:49:36.183208Z",
+  "updated_at": "2026-12-03T22:49:36.183208Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "c77b11cc-cc02-473e-86ca-631445501c06",
+  "statement": "I <u>am flying</u> an airplane.",
+  "image_asset_id": "49b4eb20-2f3f-438c-a9a5-27bdc1131068",
+  "sort_order": 4,
+  "word_choice": [
+    "am flying",
+    "is flying",
+    "are flying"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

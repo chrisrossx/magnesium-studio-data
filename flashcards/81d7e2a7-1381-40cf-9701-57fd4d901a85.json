@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "81d7e2a7-1381-40cf-9701-57fd4d901a85",
+  "created_at": "2026-12-03T22:49:35.761869Z",
+  "updated_at": "2026-12-03T22:49:35.761869Z",
+  "grammar_type_id": "34a4bdd3-b14f-4d29-b49d-ecebe931bacf",
+  "category_id": "a76c0f7d-b66a-4ead-a0ff-f0b78f786f7f",
+  "subcategory_id": "731ba7ec-c880-4d6c-99d0-1d53df9db641",
+  "statement": "<u>He</u> is kicking.",
+  "image_asset_id": "74832b09-caa8-40f1-b26e-f5b920f67cb2",
+  "sort_order": 1,
+  "word_choice": [
+    "He",
+    "She",
+    "They"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

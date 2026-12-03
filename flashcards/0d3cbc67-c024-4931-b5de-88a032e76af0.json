@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "0d3cbc67-c024-4931-b5de-88a032e76af0",
+  "created_at": "2026-12-03T22:49:35.813203Z",
+  "updated_at": "2026-12-03T22:53:19.388337Z",
+  "grammar_type_id": "34a4bdd3-b14f-4d29-b49d-ecebe931bacf",
+  "category_id": "a76c0f7d-b66a-4ead-a0ff-f0b78f786f7f",
+  "subcategory_id": "431acf96-a071-4c89-a987-e80cdd539f37",
+  "statement": "<u>They</u> are painting.",
+  "image_asset_id": "ef9c7901-34da-4231-93ac-9a2d2ac34721",
+  "sort_order": 2,
+  "word_choice": [
+    "They",
+    "It",
+    "I"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

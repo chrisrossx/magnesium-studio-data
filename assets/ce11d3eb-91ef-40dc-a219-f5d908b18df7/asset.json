@@ -1,0 +1,26 @@
+{
+  "schema_version": 5,
+  "id": "ce11d3eb-91ef-40dc-a219-f5d908b18df7",
+  "created_at": "2026-12-03T22:49:35.013043Z",
+  "updated_at": "2026-12-03T22:49:35.013043Z",
+  "title": "present_progressives_we_are_001",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "present_progressives_we_are_001.webp",
+  "media": {
+    "mime_type": "image/webp",
+    "format": "webp",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 193424,
+    "sha256": "e58b12b19495765109a3013aa16c228681b76871b188ae4066ca2a5a1c562a63",
+    "color_profile": null,
+    "exif": {}
+  }
+}

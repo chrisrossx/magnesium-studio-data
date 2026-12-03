@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "3c46e97a-7f65-4406-a586-66e6ac739333",
+  "created_at": "2026-12-03T22:49:36.265148Z",
+  "updated_at": "2026-12-03T22:59:18.407207Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "72be9ab9-f9ac-4142-b383-690614b1c07a",
+  "statement": "She <u>is writing</u> a spooky story.",
+  "image_asset_id": "86c93717-a8a9-4d67-abe4-228fd452febd",
+  "sort_order": 7,
+  "word_choice": [
+    "is writing",
+    "am writing",
+    "are writing"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

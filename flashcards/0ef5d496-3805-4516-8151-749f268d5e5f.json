@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "0ef5d496-3805-4516-8151-749f268d5e5f",
+  "created_at": "2026-12-03T22:49:36.374339Z",
+  "updated_at": "2026-12-03T22:49:36.374339Z",
+  "grammar_type_id": "1c7dc053-5e73-4664-8813-247d836c6b5b",
+  "category_id": "2587d3ce-880c-464b-8ac5-2465492e3447",
+  "subcategory_id": "77f7ddcb-7a93-4793-9fbb-77514bb5c7df",
+  "statement": "He left his <u>keys</u> on the counter.",
+  "image_asset_id": "13e76654-d5c1-45bd-afaf-3d262073e373",
+  "sort_order": 10,
+  "word_choice": [
+    "keys",
+    "key",
+    "rocks"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

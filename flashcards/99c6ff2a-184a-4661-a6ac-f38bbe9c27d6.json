@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "99c6ff2a-184a-4661-a6ac-f38bbe9c27d6",
+  "created_at": "2026-12-03T22:49:35.931359Z",
+  "updated_at": "2026-12-03T22:55:13.830591Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "af86b7a6-2fe8-4be4-ad10-55fe109dded5",
+  "subcategory_id": "717f2055-640d-4b7a-9046-acac6b30967f",
+  "statement": "<u>She is</u> drawing a picture.",
+  "image_asset_id": "9e5f9cc8-f4eb-453b-bbb0-56d3d9bc7892",
+  "sort_order": 9,
+  "word_choice": [
+    "She is",
+    "He did",
+    "They were"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 5,
+  "id": "5dd80e62-0d5f-49a2-a1f5-81c499ec59f8",
+  "created_at": "2026-12-03T22:49:34.250093Z",
+  "updated_at": "2026-12-03T22:49:34.250093Z",
+  "title": "i_do_008",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "i_do_008.webp",
+  "media": {
+    "mime_type": "image/webp",
+    "format": "webp",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 159334,
+    "sha256": "5d4c8d314d548d089a7a9cc8c696d1b3f4e121e48da413a7274c4fdaeda7f79b",
+    "color_profile": null,
+    "exif": {}
+  }
+}

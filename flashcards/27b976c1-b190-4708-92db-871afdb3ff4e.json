@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "27b976c1-b190-4708-92db-871afdb3ff4e",
+  "created_at": "2026-12-03T22:49:36.415755Z",
+  "updated_at": "2026-12-03T22:49:36.415755Z",
+  "grammar_type_id": "d67eac31-a69f-47dd-abee-ec73effcc8cd",
+  "category_id": "086f787c-82d3-4334-bf1a-49a13e5bbe6c",
+  "subcategory_id": "f95ebac4-1798-4c18-b243-07e863ef98d6",
+  "statement": "Yesterday, the dog <u>barked</u>.",
+  "image_asset_id": "3ccbf8d8-e14a-4ba2-a07e-8f1eaba8e2ae",
+  "sort_order": 5,
+  "word_choice": [
+    "barked",
+    "walked",
+    "barking"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

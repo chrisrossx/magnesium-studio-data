@@ -1,0 +1,26 @@
+{
+  "schema_version": 5,
+  "id": "86b853fc-9f01-4b58-889f-231b2198399f",
+  "created_at": "2026-12-03T22:49:35.515856Z",
+  "updated_at": "2026-12-03T22:49:35.515856Z",
+  "title": "pro_splash_light",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "pro_splash_light.png",
+  "media": {
+    "mime_type": "image/png",
+    "format": "png",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 43268,
+    "sha256": "a72c4d5d96803a9f9840ccaaa9c9e409ed17e39a2c0137f0f80bf23807404e5e",
+    "color_profile": "IEC 61966-2.1 Default RGB colour space - sRGB",
+    "exif": {}
+  }
+}

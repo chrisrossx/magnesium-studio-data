@@ -1,0 +1,26 @@
+{
+  "schema_version": 5,
+  "id": "5f8c9623-c9f6-4969-b63d-b46af135dbff",
+  "created_at": "2026-12-03T22:49:33.890111Z",
+  "updated_at": "2026-12-03T22:49:33.890111Z",
+  "title": "auxiliary_to_have_she_has",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "auxiliary_to_have_she_has.webp",
+  "media": {
+    "mime_type": "image/webp",
+    "format": "webp",
+    "width": 512,
+    "height": 512,
+    "byte_size": 60688,
+    "sha256": "2aafeaefac0b376e5192352f3a1df7400f005d9d5b82ac0239508ac9f18dd106",
+    "color_profile": null,
+    "exif": {}
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "74938566-5ba0-4aad-832b-f8cb1321db33",
+  "created_at": "2026-12-03T22:49:35.802452Z",
+  "updated_at": "2026-12-03T22:53:03.476023Z",
+  "grammar_type_id": "34a4bdd3-b14f-4d29-b49d-ecebe931bacf",
+  "category_id": "a76c0f7d-b66a-4ead-a0ff-f0b78f786f7f",
+  "subcategory_id": "7c99b410-0a93-4705-bddf-7b7bcdd47f72",
+  "statement": "<u>She</u> is opening the door.",
+  "image_asset_id": "dfa85229-ba1d-47e2-9545-6facf73b456d",
+  "sort_order": 9,
+  "word_choice": [
+    "She",
+    "He",
+    "They"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

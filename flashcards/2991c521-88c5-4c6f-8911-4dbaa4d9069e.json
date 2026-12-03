@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "2991c521-88c5-4c6f-8911-4dbaa4d9069e",
+  "created_at": "2026-12-03T22:49:36.325289Z",
+  "updated_at": "2026-12-03T22:59:50.555137Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "0a79a98c-defd-4fb9-bd13-371050b0d912",
+  "statement": "We <u>are decorating</u> for the party.",
+  "image_asset_id": "09acdd07-b41c-4d1c-902a-d8109b6aafb3",
+  "sort_order": 11,
+  "word_choice": [
+    "are decorating",
+    "is decorating",
+    "am decorating"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

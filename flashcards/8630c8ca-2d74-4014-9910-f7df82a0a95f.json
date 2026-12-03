@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "8630c8ca-2d74-4014-9910-f7df82a0a95f",
+  "created_at": "2026-12-03T22:49:36.297947Z",
+  "updated_at": "2026-12-03T22:59:40.736152Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "ef402991-18e8-4b1e-b96f-700c52d2d062",
+  "statement": "They <u>are building</u> a large fort.",
+  "image_asset_id": "3fd751c0-e214-4263-b6e5-372d91edaaee",
+  "sort_order": 10,
+  "word_choice": [
+    "are building",
+    "is building",
+    "am building"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

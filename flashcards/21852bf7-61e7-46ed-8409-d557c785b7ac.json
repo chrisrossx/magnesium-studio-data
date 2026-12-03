@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "21852bf7-61e7-46ed-8409-d557c785b7ac",
+  "created_at": "2026-12-03T22:49:36.425044Z",
+  "updated_at": "2026-12-03T22:49:36.425044Z",
+  "grammar_type_id": "d67eac31-a69f-47dd-abee-ec73effcc8cd",
+  "category_id": "086f787c-82d3-4334-bf1a-49a13e5bbe6c",
+  "subcategory_id": "f95ebac4-1798-4c18-b243-07e863ef98d6",
+  "statement": "Yesterday, they <u>danced</u>.",
+  "image_asset_id": "0853edf4-655e-45cc-ab23-c00a70619ae1",
+  "sort_order": 9,
+  "word_choice": [
+    "danced",
+    "ran",
+    "dancing"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

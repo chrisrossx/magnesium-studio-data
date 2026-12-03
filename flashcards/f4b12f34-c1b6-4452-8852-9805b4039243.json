@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "f4b12f34-c1b6-4452-8852-9805b4039243",
+  "created_at": "2026-12-03T22:49:36.161110Z",
+  "updated_at": "2026-12-03T22:57:25.392407Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "7f79cd2a-093b-48f1-80ad-558a275ac48e",
+  "subcategory_id": "1cad1632-8da0-4a1b-99ad-e71a6f3a6535",
+  "statement": "<u>I did</u> finish my puzzle.",
+  "image_asset_id": "44f66094-3e78-4a62-8cb7-13910c7f6d5c",
+  "sort_order": 6,
+  "word_choice": [
+    "I did",
+    "You were",
+    "They are"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

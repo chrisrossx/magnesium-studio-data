@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "8f0857aa-4069-4200-a82f-fb2b5a959ea4",
+  "created_at": "2026-12-03T22:49:36.185199Z",
+  "updated_at": "2026-12-03T22:49:36.185199Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "c77b11cc-cc02-473e-86ca-631445501c06",
+  "statement": "I <u>am jumping</u> over the puddle.",
+  "image_asset_id": "533d1a6a-9032-47b7-a111-55daf05c6724",
+  "sort_order": 5,
+  "word_choice": [
+    "am jumping",
+    "is jumping",
+    "are jumping"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

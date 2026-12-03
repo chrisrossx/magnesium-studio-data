@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "b33c3e06-e573-44fd-95de-b57db7f8a0da",
+  "created_at": "2026-12-03T22:49:35.780130Z",
+  "updated_at": "2026-12-03T22:49:35.780130Z",
+  "grammar_type_id": "34a4bdd3-b14f-4d29-b49d-ecebe931bacf",
+  "category_id": "a76c0f7d-b66a-4ead-a0ff-f0b78f786f7f",
+  "subcategory_id": "731ba7ec-c880-4d6c-99d0-1d53df9db641",
+  "statement": "<u>He</u> is talking on the phone.",
+  "image_asset_id": "479c7208-a594-451e-aeea-d347f0b49f81",
+  "sort_order": 10,
+  "word_choice": [
+    "He",
+    "She",
+    "It"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

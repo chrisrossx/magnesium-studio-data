@@ -1,0 +1,26 @@
+{
+  "schema_version": 5,
+  "id": "d3913987-2562-4cc5-ae72-f8633364b6f5",
+  "created_at": "2026-12-03T22:49:34.075528Z",
+  "updated_at": "2026-12-03T22:49:34.075528Z",
+  "title": "you_are_005",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "you_are_005.webp",
+  "media": {
+    "mime_type": "image/webp",
+    "format": "webp",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 326558,
+    "sha256": "47cb628814dee8b577f74a3141d2170884fb7d73b514dba24491b00f314899db",
+    "color_profile": null,
+    "exif": {}
+  }
+}

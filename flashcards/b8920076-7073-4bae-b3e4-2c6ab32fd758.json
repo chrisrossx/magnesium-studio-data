@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "b8920076-7073-4bae-b3e4-2c6ab32fd758",
+  "created_at": "2026-12-03T22:49:36.284111Z",
+  "updated_at": "2026-12-03T22:59:40.743125Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "ef402991-18e8-4b1e-b96f-700c52d2d062",
+  "statement": "They <u>are having</u> a meal.",
+  "image_asset_id": "2ffe0ceb-ad33-4759-897e-9f8ceb2c622f",
+  "sort_order": 4,
+  "word_choice": [
+    "are having",
+    "is having",
+    "am having"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

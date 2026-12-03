@@ -1,0 +1,26 @@
+{
+  "schema_version": 5,
+  "id": "e162ce3c-697a-4821-b9b5-225a1c3cb277",
+  "created_at": "2026-12-03T22:49:33.969157Z",
+  "updated_at": "2026-12-03T22:49:33.969157Z",
+  "title": "it_is_006",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "it_is_006.webp",
+  "media": {
+    "mime_type": "image/webp",
+    "format": "webp",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 141346,
+    "sha256": "8ec588f279806fed6b7e0584d115b71d653fd390676ef3dc45b00f70eb09bd44",
+    "color_profile": null,
+    "exif": {}
+  }
+}

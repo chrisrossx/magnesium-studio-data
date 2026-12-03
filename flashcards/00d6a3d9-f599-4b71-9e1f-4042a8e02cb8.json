@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "00d6a3d9-f599-4b71-9e1f-4042a8e02cb8",
+  "created_at": "2026-12-03T22:49:36.217846Z",
+  "updated_at": "2026-12-03T22:59:04.612176Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "4c22e81a-0f92-4b06-9580-84beafdf4b47",
+  "statement": "He <u>is tying</u> his shoelaces.",
+  "image_asset_id": "64f6f81a-666a-454f-8e13-d94211511a4f",
+  "sort_order": 8,
+  "word_choice": [
+    "is tying",
+    "am tying",
+    "are tying"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "b488a272-fa2b-46e6-838e-6a21f4da03af",
+  "created_at": "2026-12-03T22:49:36.095181Z",
+  "updated_at": "2026-12-03T22:49:36.095181Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "7f79cd2a-093b-48f1-80ad-558a275ac48e",
+  "subcategory_id": "cd431368-a759-4798-a71b-a562deb3759a",
+  "statement": "<u>Do I</u> look like a superhero?",
+  "image_asset_id": "6c056c3c-854d-4020-8130-be9ee01c3e62",
+  "sort_order": 0,
+  "word_choice": [
+    "Do I",
+    "She was",
+    "Have they"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

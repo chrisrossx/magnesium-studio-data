@@ -1,0 +1,26 @@
+{
+  "schema_version": 5,
+  "id": "40c0864c-a378-446c-985e-e7d379d1d6f0",
+  "created_at": "2026-12-03T22:49:33.827308Z",
+  "updated_at": "2026-12-03T22:49:33.827308Z",
+  "title": "construction",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "construction.webp",
+  "media": {
+    "mime_type": "image/webp",
+    "format": "webp",
+    "width": 2732,
+    "height": 2048,
+    "byte_size": 693680,
+    "sha256": "b1845e5497a3fc4f65ff52dd545036a2f085ba5017dd0c32c4a87f230b402b7a",
+    "color_profile": null,
+    "exif": {}
+  }
+}

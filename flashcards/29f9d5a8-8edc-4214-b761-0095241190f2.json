@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "29f9d5a8-8edc-4214-b761-0095241190f2",
+  "created_at": "2026-12-03T22:49:36.253167Z",
+  "updated_at": "2026-12-03T22:59:18.400414Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "72be9ab9-f9ac-4142-b383-690614b1c07a",
+  "statement": "She <u>is enjoying</u> breakfast.",
+  "image_asset_id": "45ca27bb-fe5b-4992-a57f-4a8fd1006e08",
+  "sort_order": 1,
+  "word_choice": [
+    "is enjoying",
+    "am enjoying",
+    "are enjoying"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

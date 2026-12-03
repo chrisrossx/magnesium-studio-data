@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "861a9f03-c1e3-48bc-89f6-fa1a1f2af207",
+  "created_at": "2026-12-03T22:49:36.039367Z",
+  "updated_at": "2026-12-03T22:49:36.039367Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "6e173454-2bf7-4e07-809e-501478ad7965",
+  "subcategory_id": "9db778ff-6da0-4893-a86b-bc284a70742b",
+  "statement": "<u>They have</u> visited the museum.",
+  "image_asset_id": "acc34499-d20f-40d0-b0cd-2df596c00bff",
+  "sort_order": 11,
+  "word_choice": [
+    "They have",
+    "He did",
+    "Was it"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

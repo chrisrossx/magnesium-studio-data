@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "id": "f3041a5e-98cb-4596-b9c7-d61765c4ff68",
+  "created_at": "2026-12-03T22:49:36.334115Z",
+  "updated_at": "2026-12-03T22:59:59.416327Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "29f1cdaf-9e20-4e12-ba08-bbb9f99fff38",
+  "statement": "You <u>are wearing</u> a nice shirt.",
+  "image_asset_id": "87cb9d42-8b93-49d2-ae2c-0250890caf0c",
+  "sort_order": 3,
+  "word_choice": [
+    "are wearing",
+    "is wearing",
+    "am wearing"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}
