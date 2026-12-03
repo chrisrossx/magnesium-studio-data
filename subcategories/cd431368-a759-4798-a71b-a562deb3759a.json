@@ -1,10 +1,11 @@
 {
-  "schema_version": 5,
+  "schema_version": 6,
   "id": "cd431368-a759-4798-a71b-a562deb3759a",
   "created_at": "2026-12-03T22:49:35.730252Z",
   "updated_at": "2026-12-03T22:49:35.730252Z",
   "name": "I/You/We/They Do",
   "parent_id": "7f79cd2a-093b-48f1-80ad-558a275ac48e",
   "image_asset_id": "61eabfc3-95a1-4142-be3b-5b3ce087df6f",
-  "sort_order": 0
+  "sort_order": 0,
+  "pro": true
 }

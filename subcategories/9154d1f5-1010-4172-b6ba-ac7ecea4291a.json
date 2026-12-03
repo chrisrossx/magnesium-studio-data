@@ -1,10 +1,11 @@
 {
-  "schema_version": 5,
+  "schema_version": 6,
   "id": "9154d1f5-1010-4172-b6ba-ac7ecea4291a",
   "created_at": "2026-12-03T22:49:35.713278Z",
   "updated_at": "2026-12-03T22:49:35.713278Z",
   "name": "I Am",
   "parent_id": "af86b7a6-2fe8-4be4-ad10-55fe109dded5",
   "image_asset_id": "eb00a724-f6b1-4389-a1b8-db56126d2a9b",
-  "sort_order": 0
+  "sort_order": 0,
+  "pro": true
 }

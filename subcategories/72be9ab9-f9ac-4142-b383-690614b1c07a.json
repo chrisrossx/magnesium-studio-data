@@ -1,10 +1,11 @@
 {
-  "schema_version": 5,
+  "schema_version": 6,
   "id": "72be9ab9-f9ac-4142-b383-690614b1c07a",
   "created_at": "2026-12-03T22:49:35.740919Z",
   "updated_at": "2026-12-03T23:01:07.704976Z",
   "name": "She is",
   "parent_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
   "image_asset_id": "7c30beb0-a28a-4f37-84c5-5dcb1ba52586",
-  "sort_order": 2
+  "sort_order": 2,
+  "pro": true
 }
