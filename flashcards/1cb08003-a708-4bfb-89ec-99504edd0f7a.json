@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "1cb08003-a708-4bfb-89ec-99504edd0f7a",
+  "created_at": "2026-12-03T22:49:36.359350Z",
+  "updated_at": "2026-12-03T22:49:36.359350Z",
+  "grammar_type_id": "1c7dc053-5e73-4664-8813-247d836c6b5b",
+  "category_id": "2587d3ce-880c-464b-8ac5-2465492e3447",
+  "subcategory_id": "77f7ddcb-7a93-4793-9fbb-77514bb5c7df",
+  "statement": "The <u>teachers</u> are eating lunch.",
+  "image_asset_id": "0d0aff6d-d4a0-4d36-9a1a-2c0354fef7db",
+  "sort_order": 3,
+  "word_choice": [
+    "teachers",
+    "teacher",
+    "cats"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "073bcd87-60d7-43b7-8c94-d503c6e68ec0",
+  "created_at": "2026-12-03T22:49:35.911311Z",
+  "updated_at": "2026-12-03T22:55:13.814090Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "af86b7a6-2fe8-4be4-ad10-55fe109dded5",
+  "subcategory_id": "717f2055-640d-4b7a-9046-acac6b30967f",
+  "statement": "<u>It is</u> chasing a toy.",
+  "image_asset_id": "889afdb1-e739-47c3-b2c6-2862bed87243",
+  "sort_order": 0,
+  "word_choice": [
+    "It is",
+    "Did she",
+    "Have they"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

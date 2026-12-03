@@ -1,0 +1,26 @@
+{
+  "schema_version": 6,
+  "id": "24d9cae9-0547-4791-aedb-5cb1a592c21f",
+  "created_at": "2026-12-03T22:49:33.881590Z",
+  "updated_at": "2026-12-03T22:49:33.881590Z",
+  "title": "auxiliary_to_have_i_had",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "auxiliary_to_have_i_had.webp",
+  "media": {
+    "mime_type": "image/webp",
+    "format": "webp",
+    "width": 512,
+    "height": 512,
+    "byte_size": 59078,
+    "sha256": "8b33f056ab47792612ebabb2074c5bcc93cd34b64d3d390693f7a0fb55f6940e",
+    "color_profile": null,
+    "exif": {}
+  }
+}

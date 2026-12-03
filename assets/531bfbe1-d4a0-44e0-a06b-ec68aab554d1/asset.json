@@ -1,0 +1,26 @@
+{
+  "schema_version": 6,
+  "id": "531bfbe1-d4a0-44e0-a06b-ec68aab554d1",
+  "created_at": "2026-12-03T22:49:34.166920Z",
+  "updated_at": "2026-12-03T22:49:34.166920Z",
+  "title": "i_did_001",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "i_did_001.webp",
+  "media": {
+    "mime_type": "image/webp",
+    "format": "webp",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 239996,
+    "sha256": "a8aacaf919927921d47f63033c7d3395ae7163b9ffa634089bb956c753a40a01",
+    "color_profile": null,
+    "exif": {}
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "e7cc735d-2313-4de7-88e7-a2e2ce601f5e",
+  "created_at": "2026-12-03T22:49:36.035145Z",
+  "updated_at": "2026-12-03T22:49:36.035145Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "6e173454-2bf7-4e07-809e-501478ad7965",
+  "subcategory_id": "9db778ff-6da0-4893-a86b-bc284a70742b",
+  "statement": "<u>I have</u> finished my homework.",
+  "image_asset_id": "1464065f-87d2-46d3-8c23-d40c16419292",
+  "sort_order": 9,
+  "word_choice": [
+    "I have",
+    "You are",
+    "It did"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

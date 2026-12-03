@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "f9292acf-1d81-4540-9154-91c46827ccb7",
+  "created_at": "2026-12-03T22:49:35.955597Z",
+  "updated_at": "2026-12-03T22:55:27.588201Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "af86b7a6-2fe8-4be4-ad10-55fe109dded5",
+  "subcategory_id": "72ff73da-47eb-4992-810a-c40413276dd3",
+  "statement": "<u>We are</u> riding our bikes.",
+  "image_asset_id": "ebd48bc1-e268-4ba3-b39a-77c05eac0c7a",
+  "sort_order": 8,
+  "word_choice": [
+    "We are",
+    "We have",
+    "Did it"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

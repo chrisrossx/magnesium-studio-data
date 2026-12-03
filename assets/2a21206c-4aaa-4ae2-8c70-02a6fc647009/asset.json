@@ -1,0 +1,26 @@
+{
+  "schema_version": 6,
+  "id": "2a21206c-4aaa-4ae2-8c70-02a6fc647009",
+  "created_at": "2026-12-03T22:49:34.655130Z",
+  "updated_at": "2026-12-03T22:49:34.655130Z",
+  "title": "plural_irregular_012",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "plural_irregular_012.webp",
+  "media": {
+    "mime_type": "image/webp",
+    "format": "webp",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 335216,
+    "sha256": "0335531b13a117b9334da1106ede56e2c4ddba7dc3cde3345dfeb050358a3a6d",
+    "color_profile": null,
+    "exif": {}
+  }
+}

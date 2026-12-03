@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "140e22b8-4ddf-4027-b876-dbccf7731270",
+  "created_at": "2026-12-03T22:49:36.152280Z",
+  "updated_at": "2026-12-03T22:57:25.370032Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "7f79cd2a-093b-48f1-80ad-558a275ac48e",
+  "subcategory_id": "1cad1632-8da0-4a1b-99ad-e71a6f3a6535",
+  "statement": "<u>Did you</u> hear the bell?",
+  "image_asset_id": "3ad21baa-78d5-46e5-9fc4-e27369403043",
+  "sort_order": 2,
+  "word_choice": [
+    "Did you",
+    "Were we",
+    "I have"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

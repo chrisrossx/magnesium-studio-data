@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "44904bb3-4fec-4027-a4a5-0ac15c585c7f",
+  "created_at": "2026-12-03T22:49:36.304259Z",
+  "updated_at": "2026-12-03T22:59:50.560294Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "0a79a98c-defd-4fb9-bd13-371050b0d912",
+  "statement": "We <u>are cleaning</u> the table.",
+  "image_asset_id": "181ff65d-3ceb-4bd9-ab11-4b9ea2521258",
+  "sort_order": 1,
+  "word_choice": [
+    "are cleaning",
+    "is cleaning",
+    "am cleaning"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

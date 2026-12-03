@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "11bc282e-64da-48f6-b557-645595afdeaa",
+  "created_at": "2026-12-03T22:49:35.851055Z",
+  "updated_at": "2026-12-03T22:53:40.786511Z",
+  "grammar_type_id": "34a4bdd3-b14f-4d29-b49d-ecebe931bacf",
+  "category_id": "a76c0f7d-b66a-4ead-a0ff-f0b78f786f7f",
+  "subcategory_id": "f98e283d-8b1d-4e65-8c22-acb41e782f2a",
+  "statement": "<u>It</u> is long.",
+  "image_asset_id": "e68d8398-c8a3-4163-8739-46cf67b9fe73",
+  "sort_order": 8,
+  "word_choice": [
+    "It",
+    "He",
+    "I"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

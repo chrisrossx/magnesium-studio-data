@@ -1,0 +1,26 @@
+{
+  "schema_version": 6,
+  "id": "ed58b1be-1fda-42cd-87ab-6c5ba257f71d",
+  "created_at": "2026-12-03T22:49:33.836134Z",
+  "updated_at": "2026-12-03T22:49:33.836134Z",
+  "title": "space",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "space.webp",
+  "media": {
+    "mime_type": "image/webp",
+    "format": "webp",
+    "width": 2732,
+    "height": 2048,
+    "byte_size": 466276,
+    "sha256": "4c94710fd91ba52517ec871c31bc4a8035653a92bb19d97a4fb224368c674d4e",
+    "color_profile": null,
+    "exif": {}
+  }
+}

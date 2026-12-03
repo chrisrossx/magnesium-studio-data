@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "0165db3c-902b-4501-8d31-45c0bb7b863e",
+  "created_at": "2026-12-03T22:49:36.363710Z",
+  "updated_at": "2026-12-03T22:49:36.363710Z",
+  "grammar_type_id": "1c7dc053-5e73-4664-8813-247d836c6b5b",
+  "category_id": "2587d3ce-880c-464b-8ac5-2465492e3447",
+  "subcategory_id": "77f7ddcb-7a93-4793-9fbb-77514bb5c7df",
+  "statement": "The kids built high <u>sandcastles</u>.",
+  "image_asset_id": "cd2b458c-6d04-44c2-b09b-d9807b58398f",
+  "sort_order": 5,
+  "word_choice": [
+    "sandcastles",
+    "sandcastle",
+    "roads"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

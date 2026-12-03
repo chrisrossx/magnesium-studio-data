@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "d403be90-6508-40f1-8d4e-5156ee819891",
+  "created_at": "2026-12-03T22:49:36.012930Z",
+  "updated_at": "2026-12-03T22:55:58.973138Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "af86b7a6-2fe8-4be4-ad10-55fe109dded5",
+  "subcategory_id": "d93b673a-1ced-4215-9c49-986b25417c78",
+  "statement": "<u>They were</u> building a sandcastle yesterday.",
+  "image_asset_id": "8f494654-2f69-4b5b-bacb-c360b875dde3",
+  "sort_order": 11,
+  "word_choice": [
+    "They were",
+    "It had",
+    "Are you"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

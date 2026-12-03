@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "2ca5d91b-294b-49bf-ae45-044417b642ab",
+  "created_at": "2026-12-03T22:49:36.361511Z",
+  "updated_at": "2026-12-03T22:49:36.361511Z",
+  "grammar_type_id": "1c7dc053-5e73-4664-8813-247d836c6b5b",
+  "category_id": "2587d3ce-880c-464b-8ac5-2465492e3447",
+  "subcategory_id": "77f7ddcb-7a93-4793-9fbb-77514bb5c7df",
+  "statement": "Bright <u>stars</u> shine across the sky.",
+  "image_asset_id": "15796500-2e90-4afd-9e74-767750f5d00f",
+  "sort_order": 4,
+  "word_choice": [
+    "stars",
+    "star",
+    "books"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

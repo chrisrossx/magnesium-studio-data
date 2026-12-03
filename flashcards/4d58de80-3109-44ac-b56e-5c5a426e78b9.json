@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "4d58de80-3109-44ac-b56e-5c5a426e78b9",
+  "created_at": "2026-12-03T22:49:35.788150Z",
+  "updated_at": "2026-12-03T22:53:03.465863Z",
+  "grammar_type_id": "34a4bdd3-b14f-4d29-b49d-ecebe931bacf",
+  "category_id": "a76c0f7d-b66a-4ead-a0ff-f0b78f786f7f",
+  "subcategory_id": "7c99b410-0a93-4705-bddf-7b7bcdd47f72",
+  "statement": "<u>She</u> is painting.",
+  "image_asset_id": "d286ed5f-56ee-4858-b69d-8489f01fe5b4",
+  "sort_order": 2,
+  "word_choice": [
+    "She",
+    "He",
+    "They"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

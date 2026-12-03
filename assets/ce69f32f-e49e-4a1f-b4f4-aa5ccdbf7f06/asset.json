@@ -1,0 +1,26 @@
+{
+  "schema_version": 6,
+  "id": "ce69f32f-e49e-4a1f-b4f4-aa5ccdbf7f06",
+  "created_at": "2026-12-03T22:49:34.491178Z",
+  "updated_at": "2026-12-03T22:49:34.491178Z",
+  "title": "past_tense_irregular_002",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "past_tense_irregular_002.webp",
+  "media": {
+    "mime_type": "image/webp",
+    "format": "webp",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 286760,
+    "sha256": "328aef7a6de6188717fefc54f361c0ff9abee8c191e18225f062739e6c3019e1",
+    "color_profile": null,
+    "exif": {}
+  }
+}

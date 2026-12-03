@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "f4e76b71-2cc5-454d-886e-98a00f1fbe30",
+  "created_at": "2026-12-03T22:49:36.372242Z",
+  "updated_at": "2026-12-03T22:49:36.372242Z",
+  "grammar_type_id": "1c7dc053-5e73-4664-8813-247d836c6b5b",
+  "category_id": "2587d3ce-880c-464b-8ac5-2465492e3447",
+  "subcategory_id": "77f7ddcb-7a93-4793-9fbb-77514bb5c7df",
+  "statement": "<u>Wildflowers</u> covered the valley.",
+  "image_asset_id": "5840ac48-20f3-41b9-8042-b665674ec794",
+  "sort_order": 9,
+  "word_choice": [
+    "Wildflowers",
+    "Wildflower",
+    "Cars"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

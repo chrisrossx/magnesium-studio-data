@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "6f3ad6c9-236e-4050-b3c7-7e9bf6feb633",
+  "created_at": "2026-12-03T22:49:36.355185Z",
+  "updated_at": "2026-12-03T22:49:36.355185Z",
+  "grammar_type_id": "1c7dc053-5e73-4664-8813-247d836c6b5b",
+  "category_id": "2587d3ce-880c-464b-8ac5-2465492e3447",
+  "subcategory_id": "77f7ddcb-7a93-4793-9fbb-77514bb5c7df",
+  "statement": "She bought three new <u>books</u>.",
+  "image_asset_id": "142c2002-2694-400d-a951-2d05329c9f8a",
+  "sort_order": 1,
+  "word_choice": [
+    "books",
+    "book",
+    "chairs"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

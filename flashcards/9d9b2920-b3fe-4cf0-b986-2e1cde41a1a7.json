@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "9d9b2920-b3fe-4cf0-b986-2e1cde41a1a7",
+  "created_at": "2026-12-03T22:49:36.269230Z",
+  "updated_at": "2026-12-03T22:59:18.458120Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "72be9ab9-f9ac-4142-b383-690614b1c07a",
+  "statement": "She <u>is counting</u> coins.",
+  "image_asset_id": "11d148db-e579-4b7b-a469-754c758acb64",
+  "sort_order": 9,
+  "word_choice": [
+    "is counting",
+    "am counting",
+    "are counting"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

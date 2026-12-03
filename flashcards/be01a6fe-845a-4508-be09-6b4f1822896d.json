@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "be01a6fe-845a-4508-be09-6b4f1822896d",
+  "created_at": "2026-12-03T22:49:35.907048Z",
+  "updated_at": "2026-12-03T22:49:35.907048Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "af86b7a6-2fe8-4be4-ad10-55fe109dded5",
+  "subcategory_id": "9154d1f5-1010-4172-b6ba-ac7ecea4291a",
+  "statement": "<u>I am</u> jumping rope.",
+  "image_asset_id": "0fc62233-7657-430d-b9fc-9ff46cf4ac7b",
+  "sort_order": 10,
+  "word_choice": [
+    "I am",
+    "It did",
+    "They do"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

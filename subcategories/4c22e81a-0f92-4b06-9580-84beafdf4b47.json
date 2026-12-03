@@ -1,0 +1,11 @@
+{
+  "schema_version": 6,
+  "id": "4c22e81a-0f92-4b06-9580-84beafdf4b47",
+  "created_at": "2026-12-03T22:49:35.738741Z",
+  "updated_at": "2026-12-03T23:01:05.202903Z",
+  "name": "He is",
+  "parent_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "image_asset_id": "1b7ac023-843d-4eb7-b514-2269d3c3622c",
+  "sort_order": 1,
+  "pro": true
+}

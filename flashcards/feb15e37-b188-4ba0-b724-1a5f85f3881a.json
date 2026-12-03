@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "feb15e37-b188-4ba0-b724-1a5f85f3881a",
+  "created_at": "2026-12-03T22:49:36.209161Z",
+  "updated_at": "2026-12-03T22:59:04.641945Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "4c22e81a-0f92-4b06-9580-84beafdf4b47",
+  "statement": "He <u>is playing</u> basketball.",
+  "image_asset_id": "06b82310-2460-4598-8119-b9871e7439c3",
+  "sort_order": 4,
+  "word_choice": [
+    "is playing",
+    "am playing",
+    "are playing"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

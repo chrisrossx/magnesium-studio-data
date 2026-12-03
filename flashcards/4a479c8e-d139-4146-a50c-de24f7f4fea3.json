@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "4a479c8e-d139-4146-a50c-de24f7f4fea3",
+  "created_at": "2026-12-03T22:49:36.059365Z",
+  "updated_at": "2026-12-03T22:56:36.915711Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "6e173454-2bf7-4e07-809e-501478ad7965",
+  "subcategory_id": "9adcbc18-e787-44b0-bbe7-c628846b665c",
+  "statement": "<u>He has</u> covered his eyes.",
+  "image_asset_id": "e3a54b6a-ed74-4bb4-8996-b8a660369455",
+  "sort_order": 8,
+  "word_choice": [
+    "He has",
+    "It was",
+    "Do they"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

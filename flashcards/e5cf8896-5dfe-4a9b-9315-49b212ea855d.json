@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "e5cf8896-5dfe-4a9b-9315-49b212ea855d",
+  "created_at": "2026-12-03T22:49:36.195894Z",
+  "updated_at": "2026-12-03T22:49:36.195894Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "c77b11cc-cc02-473e-86ca-631445501c06",
+  "statement": "I <u>am feeding</u> the ducks.",
+  "image_asset_id": "adc3d8d1-8895-4a99-b910-ba2528835ebe",
+  "sort_order": 10,
+  "word_choice": [
+    "am feeding",
+    "is feeding",
+    "are feeding"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 6,
+  "id": "d602ed0a-8d13-494d-b35d-3cfaffeef4aa",
+  "created_at": "2026-12-03T22:49:33.855454Z",
+  "updated_at": "2026-12-03T22:49:33.855454Z",
+  "title": "auxiliary_to_be_it_was",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "auxiliary_to_be_it_was.webp",
+  "media": {
+    "mime_type": "image/webp",
+    "format": "webp",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 200782,
+    "sha256": "e226f250cec7fb8b489c6ae8e231a05f6a7bbe3d71298c65c43fbc6ed492820b",
+    "color_profile": null,
+    "exif": {}
+  }
+}

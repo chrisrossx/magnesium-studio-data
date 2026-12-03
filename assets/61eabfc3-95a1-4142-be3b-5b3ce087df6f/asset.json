@@ -1,0 +1,26 @@
+{
+  "schema_version": 6,
+  "id": "61eabfc3-95a1-4142-be3b-5b3ce087df6f",
+  "created_at": "2026-12-03T22:49:33.873140Z",
+  "updated_at": "2026-12-03T22:49:33.873140Z",
+  "title": "auxiliary_to_do_i_do",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "auxiliary_to_do_i_do.webp",
+  "media": {
+    "mime_type": "image/webp",
+    "format": "webp",
+    "width": 512,
+    "height": 512,
+    "byte_size": 62842,
+    "sha256": "8c7a357200866a9b83b8d66860ded4f8bd42726f3ecbc1a2b0a4ec21de24f857",
+    "color_profile": null,
+    "exif": {}
+  }
+}

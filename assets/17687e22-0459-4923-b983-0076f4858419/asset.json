@@ -1,0 +1,26 @@
+{
+  "schema_version": 6,
+  "id": "17687e22-0459-4923-b983-0076f4858419",
+  "created_at": "2026-12-03T22:49:35.329235Z",
+  "updated_at": "2026-12-03T22:49:35.329235Z",
+  "title": "pronoun_i",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "pronoun_i.webp",
+  "media": {
+    "mime_type": "image/webp",
+    "format": "webp",
+    "width": 512,
+    "height": 512,
+    "byte_size": 9258,
+    "sha256": "e3c060ea80acc192f6c1a829db046383cb02b2e82e0aecb236a9531d7f0b4a22",
+    "color_profile": null,
+    "exif": {}
+  }
+}

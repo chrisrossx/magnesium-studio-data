@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "e1164301-c047-49f9-8efc-65baaabb9a32",
+  "created_at": "2026-12-03T22:49:36.413430Z",
+  "updated_at": "2026-12-03T22:49:36.413430Z",
+  "grammar_type_id": "d67eac31-a69f-47dd-abee-ec73effcc8cd",
+  "category_id": "086f787c-82d3-4334-bf1a-49a13e5bbe6c",
+  "subcategory_id": "f95ebac4-1798-4c18-b243-07e863ef98d6",
+  "statement": "Yesterday, we <u>painted</u> the walls.",
+  "image_asset_id": "696037b6-8266-4894-a6b3-2ff86bbe807e",
+  "sort_order": 4,
+  "word_choice": [
+    "painted",
+    "paints",
+    "painting"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

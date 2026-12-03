@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "35dea1bf-50d9-489d-a050-669a16453d54",
+  "created_at": "2026-12-03T22:49:36.145365Z",
+  "updated_at": "2026-12-03T22:57:13.807235Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "7f79cd2a-093b-48f1-80ad-558a275ac48e",
+  "subcategory_id": "e3d5ad04-4716-4341-8570-c279e47db348",
+  "statement": "<u>Does he</u> know how to ride a bicycle?",
+  "image_asset_id": "8f6b36e2-4d73-4526-8cba-7e3962890b94",
+  "sort_order": 11,
+  "word_choice": [
+    "Does he",
+    "It was",
+    "Had it"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

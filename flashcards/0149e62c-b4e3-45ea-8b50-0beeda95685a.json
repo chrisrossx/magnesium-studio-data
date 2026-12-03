@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "0149e62c-b4e3-45ea-8b50-0beeda95685a",
+  "created_at": "2026-12-03T22:49:35.776137Z",
+  "updated_at": "2026-12-03T22:49:35.776137Z",
+  "grammar_type_id": "34a4bdd3-b14f-4d29-b49d-ecebe931bacf",
+  "category_id": "a76c0f7d-b66a-4ead-a0ff-f0b78f786f7f",
+  "subcategory_id": "731ba7ec-c880-4d6c-99d0-1d53df9db641",
+  "statement": "<u>He</u> is happy.",
+  "image_asset_id": "b4ce8693-237b-4dd1-bdd4-50ac02b10bea",
+  "sort_order": 8,
+  "word_choice": [
+    "He",
+    "I",
+    "It"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "c1f10299-d085-4fb5-bb72-6a189ca93f03",
+  "created_at": "2026-12-03T22:49:35.935999Z",
+  "updated_at": "2026-12-03T22:55:13.835207Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "af86b7a6-2fe8-4be4-ad10-55fe109dded5",
+  "subcategory_id": "717f2055-640d-4b7a-9046-acac6b30967f",
+  "statement": "<u>He is</u> playing soccer.",
+  "image_asset_id": "3a863abb-00a1-4db9-8202-efb0e119046b",
+  "sort_order": 11,
+  "word_choice": [
+    "He is",
+    "They was",
+    "She did"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "5729c81d-cd43-48b0-8461-671785631c7e",
+  "created_at": "2026-12-03T22:49:35.766126Z",
+  "updated_at": "2026-12-03T22:49:35.766126Z",
+  "grammar_type_id": "34a4bdd3-b14f-4d29-b49d-ecebe931bacf",
+  "category_id": "a76c0f7d-b66a-4ead-a0ff-f0b78f786f7f",
+  "subcategory_id": "731ba7ec-c880-4d6c-99d0-1d53df9db641",
+  "statement": "<u>He</u> is crying.",
+  "image_asset_id": "e06178ef-9775-4d9a-bcbe-0867dfbfc4b8",
+  "sort_order": 3,
+  "word_choice": [
+    "He",
+    "It",
+    "They"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

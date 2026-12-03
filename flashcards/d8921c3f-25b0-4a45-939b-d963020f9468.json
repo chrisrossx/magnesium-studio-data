@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "d8921c3f-25b0-4a45-939b-d963020f9468",
+  "created_at": "2026-12-03T22:49:36.308623Z",
+  "updated_at": "2026-12-03T22:59:50.577104Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "0a79a98c-defd-4fb9-bd13-371050b0d912",
+  "statement": "We <u>are singing</u> in the competition.",
+  "image_asset_id": "4ba70eb0-6dae-4757-bf8a-b5d57cd46c97",
+  "sort_order": 3,
+  "word_choice": [
+    "are singing",
+    "is singing",
+    "am singing"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

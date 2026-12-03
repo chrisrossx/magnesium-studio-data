@@ -1,0 +1,26 @@
+{
+  "schema_version": 6,
+  "id": "2f899358-b843-4746-b3b3-15edc1af053f",
+  "created_at": "2026-12-03T22:49:35.468920Z",
+  "updated_at": "2026-12-03T22:49:35.468920Z",
+  "title": "adaptive",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "adaptive.png",
+  "media": {
+    "mime_type": "image/png",
+    "format": "png",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 40243,
+    "sha256": "82e8808342a6434f2c3b29d8558d575f85bbb041657d81f557161a28b23fa53a",
+    "color_profile": "IEC 61966-2.1 Default RGB colour space - sRGB",
+    "exif": {}
+  }
+}

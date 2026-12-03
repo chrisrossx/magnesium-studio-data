@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "305c2cd7-7950-4e29-b3f9-a286b2d9cceb",
+  "created_at": "2026-12-03T22:49:36.422550Z",
+  "updated_at": "2026-12-03T22:49:36.422550Z",
+  "grammar_type_id": "d67eac31-a69f-47dd-abee-ec73effcc8cd",
+  "category_id": "086f787c-82d3-4334-bf1a-49a13e5bbe6c",
+  "subcategory_id": "f95ebac4-1798-4c18-b243-07e863ef98d6",
+  "statement": "Yesterday, he <u>raised</u> his hand.",
+  "image_asset_id": "3f202838-cd36-4e82-8bbf-bc67607d355d",
+  "sort_order": 8,
+  "word_choice": [
+    "raised",
+    "walked",
+    "cleaned"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

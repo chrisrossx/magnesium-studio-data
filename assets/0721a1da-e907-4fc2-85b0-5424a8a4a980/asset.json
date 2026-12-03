@@ -1,0 +1,26 @@
+{
+  "schema_version": 6,
+  "id": "0721a1da-e907-4fc2-85b0-5424a8a4a980",
+  "created_at": "2026-12-03T22:49:35.237369Z",
+  "updated_at": "2026-12-03T22:49:35.237369Z",
+  "title": "i_am_writing",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "i_am_writing.webp",
+  "media": {
+    "mime_type": "image/webp",
+    "format": "webp",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 29902,
+    "sha256": "ea67568d8a90071a4dfa0dc5a3bc9c8cc1b30191d55275b51fe5bdbd1a2f7a98",
+    "color_profile": null,
+    "exif": {}
+  }
+}

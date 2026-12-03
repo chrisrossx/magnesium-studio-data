@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "b456fc0c-1ea0-47bf-b638-878941dfdf38",
+  "created_at": "2026-12-03T22:49:36.267234Z",
+  "updated_at": "2026-12-03T22:59:18.464974Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "72be9ab9-f9ac-4142-b383-690614b1c07a",
+  "statement": "She <u>is planting</u> flowers.",
+  "image_asset_id": "84a21c53-6ef2-4bcf-9d3a-1945234ac1bb",
+  "sort_order": 8,
+  "word_choice": [
+    "is planting",
+    "am planting",
+    "are planting"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

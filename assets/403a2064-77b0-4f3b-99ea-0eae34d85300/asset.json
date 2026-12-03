@@ -1,0 +1,26 @@
+{
+  "schema_version": 6,
+  "id": "403a2064-77b0-4f3b-99ea-0eae34d85300",
+  "created_at": "2026-12-03T22:49:34.267490Z",
+  "updated_at": "2026-12-03T22:49:34.267490Z",
+  "title": "i_do_012",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "i_do_012.webp",
+  "media": {
+    "mime_type": "image/webp",
+    "format": "webp",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 208458,
+    "sha256": "52916f69b86b9797e51f8acb88033ff53ef2a2123f6739a6c394374610cfca73",
+    "color_profile": null,
+    "exif": {}
+  }
+}

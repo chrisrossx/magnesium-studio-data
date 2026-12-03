@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "f5b02e32-0440-45cc-a75e-f9fccdc5da8b",
+  "created_at": "2026-12-03T22:49:35.800272Z",
+  "updated_at": "2026-12-03T22:53:03.486230Z",
+  "grammar_type_id": "34a4bdd3-b14f-4d29-b49d-ecebe931bacf",
+  "category_id": "a76c0f7d-b66a-4ead-a0ff-f0b78f786f7f",
+  "subcategory_id": "7c99b410-0a93-4705-bddf-7b7bcdd47f72",
+  "statement": "<u>She</u> is happy.",
+  "image_asset_id": "f5dea46c-09c1-419c-ab1e-849a412a9995",
+  "sort_order": 8,
+  "word_choice": [
+    "She",
+    "I",
+    "It"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

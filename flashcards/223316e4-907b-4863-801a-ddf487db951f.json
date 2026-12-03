@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "223316e4-907b-4863-801a-ddf487db951f",
+  "created_at": "2026-12-03T22:49:36.342232Z",
+  "updated_at": "2026-12-03T22:59:59.390175Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "29f1cdaf-9e20-4e12-ba08-bbb9f99fff38",
+  "statement": "You <u>are clapping</u> your hands.",
+  "image_asset_id": "8ddc7e54-8216-45d4-8b7d-b14a6b82c691",
+  "sort_order": 7,
+  "word_choice": [
+    "are clapping",
+    "is clapping",
+    "am clapping"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

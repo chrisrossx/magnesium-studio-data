@@ -1,0 +1,26 @@
+{
+  "schema_version": 6,
+  "id": "3ad7bc6a-3d11-4fe7-ae54-8c2bebd25fab",
+  "created_at": "2026-12-03T22:49:35.354986Z",
+  "updated_at": "2026-12-03T22:49:35.354986Z",
+  "title": "she_002",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "she_002.webp",
+  "media": {
+    "mime_type": "image/webp",
+    "format": "webp",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 218844,
+    "sha256": "52d4aa7dfe43ad0ca284a63deeffc2961dcd4ed64ce391ea721335c00bc2be21",
+    "color_profile": null,
+    "exif": {}
+  }
+}

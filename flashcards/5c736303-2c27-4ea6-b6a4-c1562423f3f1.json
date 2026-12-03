@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "5c736303-2c27-4ea6-b6a4-c1562423f3f1",
+  "created_at": "2026-12-03T22:49:36.226138Z",
+  "updated_at": "2026-12-03T22:59:10.674131Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "a8590b06-603a-41ef-afa2-d4742e50a9de",
+  "statement": "It <u>is chasing</u> the ball.",
+  "image_asset_id": "02d9e22f-70bb-400c-b171-3702e8c9a9f7",
+  "sort_order": 0,
+  "word_choice": [
+    "is chasing",
+    "am chasing",
+    "are chasing"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

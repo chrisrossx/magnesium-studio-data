@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "050032ee-cf12-4376-8978-099ebcdf8c4d",
+  "created_at": "2026-12-03T22:49:36.418135Z",
+  "updated_at": "2026-12-03T22:49:36.418135Z",
+  "grammar_type_id": "d67eac31-a69f-47dd-abee-ec73effcc8cd",
+  "category_id": "086f787c-82d3-4334-bf1a-49a13e5bbe6c",
+  "subcategory_id": "f95ebac4-1798-4c18-b243-07e863ef98d6",
+  "statement": "Yesterday, she <u>cleaned</u> her desk.",
+  "image_asset_id": "3bc30bb2-2580-45fd-9c25-7c8f40268d06",
+  "sort_order": 6,
+  "word_choice": [
+    "cleaned",
+    "read",
+    "cleaning"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 6,
+  "id": "4fbcaae8-22aa-4a3c-865b-d3353cda3434",
+  "created_at": "2026-12-03T22:49:35.379186Z",
+  "updated_at": "2026-12-03T22:49:35.379186Z",
+  "title": "she_007",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "she_007.webp",
+  "media": {
+    "mime_type": "image/webp",
+    "format": "webp",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 78242,
+    "sha256": "4ade6941725878076c26ab14f611db7d1f316021b69b3ba6355bfecdcdc7cdbe",
+    "color_profile": null,
+    "exif": {}
+  }
+}

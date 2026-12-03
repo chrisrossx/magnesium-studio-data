@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "b564c10d-5bc4-4e48-9705-362af69f8799",
+  "created_at": "2026-12-03T22:49:36.133156Z",
+  "updated_at": "2026-12-03T22:57:13.823287Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "7f79cd2a-093b-48f1-80ad-558a275ac48e",
+  "subcategory_id": "e3d5ad04-4716-4341-8570-c279e47db348",
+  "statement": "<u>Does it</u> make noises?",
+  "image_asset_id": "250fa9a4-8a3d-4c1d-8a7a-1dd62fb3390f",
+  "sort_order": 5,
+  "word_choice": [
+    "Does it",
+    "You are",
+    "Had he"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

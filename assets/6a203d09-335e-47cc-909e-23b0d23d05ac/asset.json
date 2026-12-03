@@ -1,0 +1,26 @@
+{
+  "schema_version": 6,
+  "id": "6a203d09-335e-47cc-909e-23b0d23d05ac",
+  "created_at": "2026-12-03T22:49:35.493622Z",
+  "updated_at": "2026-12-03T22:49:35.493622Z",
+  "title": "lite_splash_light",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "lite_splash_light.png",
+  "media": {
+    "mime_type": "image/png",
+    "format": "png",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 43321,
+    "sha256": "18454556aa82af0a6487ed886c443ca303baa09ea461641d3da2d5365906f245",
+    "color_profile": "IEC 61966-2.1 Default RGB colour space - sRGB",
+    "exif": {}
+  }
+}

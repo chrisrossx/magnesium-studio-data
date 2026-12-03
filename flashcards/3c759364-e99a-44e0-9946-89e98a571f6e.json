@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "3c759364-e99a-44e0-9946-89e98a571f6e",
+  "created_at": "2026-12-03T22:49:36.204923Z",
+  "updated_at": "2026-12-03T22:59:04.620801Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "4c22e81a-0f92-4b06-9580-84beafdf4b47",
+  "statement": "He <u>is driving</u> me to school.",
+  "image_asset_id": "18036a64-6138-42d6-8378-0297af5e7dcf",
+  "sort_order": 2,
+  "word_choice": [
+    "is driving",
+    "am driving",
+    "are driving"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

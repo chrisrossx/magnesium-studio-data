@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "6e51634b-5fb6-4a4a-a9f9-92096f960a02",
+  "created_at": "2026-12-03T22:49:35.924417Z",
+  "updated_at": "2026-12-03T22:55:13.823925Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "af86b7a6-2fe8-4be4-ad10-55fe109dded5",
+  "subcategory_id": "717f2055-640d-4b7a-9046-acac6b30967f",
+  "statement": "<u>She is</u> sharing.",
+  "image_asset_id": "017bdb89-f276-47f9-84b0-2d751f0c77eb",
+  "sort_order": 6,
+  "word_choice": [
+    "She is",
+    "You had",
+    "It has"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 6,
+  "id": "2de48101-3e64-4641-bd1c-cde462bd0135",
+  "created_at": "2026-12-03T22:49:35.323233Z",
+  "updated_at": "2026-12-03T22:49:35.323233Z",
+  "title": "pronoun_he",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "pronoun_he.webp",
+  "media": {
+    "mime_type": "image/webp",
+    "format": "webp",
+    "width": 512,
+    "height": 512,
+    "byte_size": 53818,
+    "sha256": "a69d7f635b43634945713315369b29ff9cc2eb6cb44536837667ea14058a4b0e",
+    "color_profile": null,
+    "exif": {}
+  }
+}

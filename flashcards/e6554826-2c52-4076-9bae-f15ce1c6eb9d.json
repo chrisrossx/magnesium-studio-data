@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "e6554826-2c52-4076-9bae-f15ce1c6eb9d",
+  "created_at": "2026-12-03T22:49:36.232360Z",
+  "updated_at": "2026-12-03T22:59:10.688555Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "a8590b06-603a-41ef-afa2-d4742e50a9de",
+  "statement": "It <u>is melting</u> quickly.",
+  "image_asset_id": "b8883341-c8c1-4a0c-b86f-634195cde058",
+  "sort_order": 3,
+  "word_choice": [
+    "is melting",
+    "am melting",
+    "are melting"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

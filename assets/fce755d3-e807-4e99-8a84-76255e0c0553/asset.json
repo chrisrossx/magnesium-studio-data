@@ -1,0 +1,26 @@
+{
+  "schema_version": 6,
+  "id": "fce755d3-e807-4e99-8a84-76255e0c0553",
+  "created_at": "2026-12-03T22:49:35.447572Z",
+  "updated_at": "2026-12-03T22:49:35.447572Z",
+  "title": "they_009",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "they_009.webp",
+  "media": {
+    "mime_type": "image/webp",
+    "format": "webp",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 217356,
+    "sha256": "20894abf7d9b25727613abd2a922d1e52b31d76661d2424c55859add6c8b420f",
+    "color_profile": null,
+    "exif": {}
+  }
+}

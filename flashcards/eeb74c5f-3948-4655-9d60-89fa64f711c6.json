@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "eeb74c5f-3948-4655-9d60-89fa64f711c6",
+  "created_at": "2026-12-03T22:49:36.176158Z",
+  "updated_at": "2026-12-03T22:49:36.176158Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "c77b11cc-cc02-473e-86ca-631445501c06",
+  "statement": "I <u>am drawing</u> a picture.",
+  "image_asset_id": "cdecf2c1-42a1-4604-b19c-19c0509f7f50",
+  "sort_order": 1,
+  "word_choice": [
+    "am drawing",
+    "is drawing",
+    "are drawing"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

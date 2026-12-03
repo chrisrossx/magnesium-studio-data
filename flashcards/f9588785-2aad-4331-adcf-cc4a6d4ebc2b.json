@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "f9588785-2aad-4331-adcf-cc4a6d4ebc2b",
+  "created_at": "2026-12-03T22:49:35.888888Z",
+  "updated_at": "2026-12-03T22:49:35.888888Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "af86b7a6-2fe8-4be4-ad10-55fe109dded5",
+  "subcategory_id": "9154d1f5-1010-4172-b6ba-ac7ecea4291a",
+  "statement": "<u>I am</u> cooking dinner.",
+  "image_asset_id": "d75f83e9-566c-490d-a744-e82d1e7039d3",
+  "sort_order": 2,
+  "word_choice": [
+    "I am",
+    "Had he",
+    "Is it"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

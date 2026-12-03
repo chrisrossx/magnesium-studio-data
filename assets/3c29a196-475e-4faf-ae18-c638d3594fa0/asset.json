@@ -1,0 +1,26 @@
+{
+  "schema_version": 6,
+  "id": "3c29a196-475e-4faf-ae18-c638d3594fa0",
+  "created_at": "2026-12-03T22:49:34.912277Z",
+  "updated_at": "2026-12-03T22:49:34.912277Z",
+  "title": "present_progressives_she_is_005",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "present_progressives_she_is_005.webp",
+  "media": {
+    "mime_type": "image/webp",
+    "format": "webp",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 151796,
+    "sha256": "d366b2f7b82d1874a781ba5aa8f49c2aeff6ac96a21ab6858b06551ed8b9cfbb",
+    "color_profile": null,
+    "exif": {}
+  }
+}

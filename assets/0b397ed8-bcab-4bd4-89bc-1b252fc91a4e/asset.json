@@ -1,0 +1,26 @@
+{
+  "schema_version": 6,
+  "id": "0b397ed8-bcab-4bd4-89bc-1b252fc91a4e",
+  "created_at": "2026-12-03T22:49:33.794890Z",
+  "updated_at": "2026-12-03T22:49:33.794890Z",
+  "title": "alligator_002",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "alligator_002.webp",
+  "media": {
+    "mime_type": "image/webp",
+    "format": "webp",
+    "width": 1440,
+    "height": 1080,
+    "byte_size": 120742,
+    "sha256": "42b1ef6bce2d43588d18a38b29ecd3cfdff92aa6c2d98a51a87df61b617d30b4",
+    "color_profile": null,
+    "exif": {}
+  }
+}

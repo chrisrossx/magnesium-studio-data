@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "826c6072-1b7a-4e1b-a039-26a076113453",
+  "created_at": "2026-12-03T22:49:35.920148Z",
+  "updated_at": "2026-12-03T22:55:13.828295Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "af86b7a6-2fe8-4be4-ad10-55fe109dded5",
+  "subcategory_id": "717f2055-640d-4b7a-9046-acac6b30967f",
+  "statement": "<u>Is he</u> building a castle?",
+  "image_asset_id": "72f42881-7117-4c9b-a1a5-4a60e20bef81",
+  "sort_order": 4,
+  "word_choice": [
+    "Is he",
+    "You were",
+    "It has"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

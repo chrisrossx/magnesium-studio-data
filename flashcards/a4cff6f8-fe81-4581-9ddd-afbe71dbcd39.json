@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "a4cff6f8-fe81-4581-9ddd-afbe71dbcd39",
+  "created_at": "2026-12-03T22:49:36.427122Z",
+  "updated_at": "2026-12-03T22:49:36.427122Z",
+  "grammar_type_id": "d67eac31-a69f-47dd-abee-ec73effcc8cd",
+  "category_id": "086f787c-82d3-4334-bf1a-49a13e5bbe6c",
+  "subcategory_id": "f95ebac4-1798-4c18-b243-07e863ef98d6",
+  "statement": "Yesterday, the mechanic <u>fixed</u> the engine.",
+  "image_asset_id": "525eca9f-8863-475e-b143-aa6db9eedf32",
+  "sort_order": 10,
+  "word_choice": [
+    "fixed",
+    "dropped",
+    "fixing"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

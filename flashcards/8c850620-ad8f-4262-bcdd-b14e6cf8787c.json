@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "8c850620-ad8f-4262-bcdd-b14e6cf8787c",
+  "created_at": "2026-12-03T22:49:36.064165Z",
+  "updated_at": "2026-12-03T22:56:36.927987Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "6e173454-2bf7-4e07-809e-501478ad7965",
+  "subcategory_id": "9adcbc18-e787-44b0-bbe7-c628846b665c",
+  "statement": "<u>He has</u> finished his homework.",
+  "image_asset_id": "d9e1c080-75d4-4e41-ad6a-33bfa19e41c7",
+  "sort_order": 10,
+  "word_choice": [
+    "He has",
+    "They were",
+    "It was"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

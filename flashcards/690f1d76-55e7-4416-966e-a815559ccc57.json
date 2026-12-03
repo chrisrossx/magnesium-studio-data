@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "690f1d76-55e7-4416-966e-a815559ccc57",
+  "created_at": "2026-12-03T22:49:36.255201Z",
+  "updated_at": "2026-12-03T22:59:18.435818Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "72be9ab9-f9ac-4142-b383-690614b1c07a",
+  "statement": "She <u>is building</u> a sandcastle.",
+  "image_asset_id": "ab876c32-fe33-48e3-8faf-f627c730dd12",
+  "sort_order": 2,
+  "word_choice": [
+    "is building",
+    "am building",
+    "are building"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

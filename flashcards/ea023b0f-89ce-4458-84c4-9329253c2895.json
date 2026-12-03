@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "ea023b0f-89ce-4458-84c4-9329253c2895",
+  "created_at": "2026-12-03T22:49:36.099614Z",
+  "updated_at": "2026-12-03T22:49:36.099614Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "7f79cd2a-093b-48f1-80ad-558a275ac48e",
+  "subcategory_id": "cd431368-a759-4798-a71b-a562deb3759a",
+  "statement": "<u>Do they</u> know the time?",
+  "image_asset_id": "7623334a-d1ab-470f-a057-b4fddada0d64",
+  "sort_order": 2,
+  "word_choice": [
+    "Do they",
+    "Am I",
+    "She has"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

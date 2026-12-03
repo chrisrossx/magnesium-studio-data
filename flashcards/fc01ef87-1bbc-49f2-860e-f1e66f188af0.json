@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "fc01ef87-1bbc-49f2-860e-f1e66f188af0",
+  "created_at": "2026-12-03T22:49:36.030386Z",
+  "updated_at": "2026-12-03T22:49:36.030386Z",
+  "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
+  "category_id": "6e173454-2bf7-4e07-809e-501478ad7965",
+  "subcategory_id": "9db778ff-6da0-4893-a86b-bc284a70742b",
+  "statement": "<u>They have</u> arrived at the fair.",
+  "image_asset_id": "7170bad6-1b29-4841-ad77-ec714ba981b4",
+  "sort_order": 7,
+  "word_choice": [
+    "They have",
+    "You are",
+    "She was"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

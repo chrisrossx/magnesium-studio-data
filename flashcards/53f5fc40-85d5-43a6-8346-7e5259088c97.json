@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "53f5fc40-85d5-43a6-8346-7e5259088c97",
+  "created_at": "2026-12-03T22:49:36.348608Z",
+  "updated_at": "2026-12-03T22:59:59.394877Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "29f1cdaf-9e20-4e12-ba08-bbb9f99fff38",
+  "statement": "You <u>are drawing</u> a castle.",
+  "image_asset_id": "8cf16c5f-ea44-4a88-b004-67bf60ec6297",
+  "sort_order": 10,
+  "word_choice": [
+    "are drawing",
+    "is drawing",
+    "am drawing"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "9422a5e4-2846-47cf-b005-c92e3e42ee64",
+  "created_at": "2026-12-03T22:49:35.875706Z",
+  "updated_at": "2026-12-03T22:53:50.609343Z",
+  "grammar_type_id": "34a4bdd3-b14f-4d29-b49d-ecebe931bacf",
+  "category_id": "a76c0f7d-b66a-4ead-a0ff-f0b78f786f7f",
+  "subcategory_id": "afa2f835-4a76-4cb6-a78d-2499489cd242",
+  "statement": "<u>I</u> am reading.",
+  "image_asset_id": "bfdbde68-6b0d-4fd5-8b9b-b2736c6a04f3",
+  "sort_order": 8,
+  "word_choice": [
+    "I",
+    "She",
+    "They"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

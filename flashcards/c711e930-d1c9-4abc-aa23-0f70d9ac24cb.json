@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "c711e930-d1c9-4abc-aa23-0f70d9ac24cb",
+  "created_at": "2026-12-03T22:49:36.211239Z",
+  "updated_at": "2026-12-03T22:59:04.637196Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "4c22e81a-0f92-4b06-9580-84beafdf4b47",
+  "statement": "He <u>is clapping</u> for his teammate.",
+  "image_asset_id": "7dbc00a3-e808-4f9d-a646-efd5d95c6ed0",
+  "sort_order": 5,
+  "word_choice": [
+    "is clapping",
+    "am clapping",
+    "are clapping"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

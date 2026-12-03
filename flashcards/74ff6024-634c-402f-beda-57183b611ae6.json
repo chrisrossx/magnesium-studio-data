@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "74ff6024-634c-402f-beda-57183b611ae6",
+  "created_at": "2026-12-03T22:49:36.263133Z",
+  "updated_at": "2026-12-03T22:59:18.443209Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "72be9ab9-f9ac-4142-b383-690614b1c07a",
+  "statement": "She <u>is baking</u> muffins.",
+  "image_asset_id": "f1f62e25-523c-46e8-b7dd-3c59a8c32b65",
+  "sort_order": 6,
+  "word_choice": [
+    "is baking",
+    "am baking",
+    "are baking"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

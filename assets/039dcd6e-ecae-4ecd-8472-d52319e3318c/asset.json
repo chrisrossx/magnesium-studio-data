@@ -1,0 +1,26 @@
+{
+  "schema_version": 6,
+  "id": "039dcd6e-ecae-4ecd-8472-d52319e3318c",
+  "created_at": "2026-12-03T22:49:34.544120Z",
+  "updated_at": "2026-12-03T22:49:34.544120Z",
+  "title": "past_tense_regular_001",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "past_tense_regular_001.webp",
+  "media": {
+    "mime_type": "image/webp",
+    "format": "webp",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 218004,
+    "sha256": "58e0882f97ec4af455d4a93835b8881e09c266178631a94d053767f2aca324db",
+    "color_profile": null,
+    "exif": {}
+  }
+}

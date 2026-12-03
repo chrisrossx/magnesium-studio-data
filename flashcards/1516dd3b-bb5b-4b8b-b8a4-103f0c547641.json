@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "1516dd3b-bb5b-4b8b-b8a4-103f0c547641",
+  "created_at": "2026-12-03T22:49:36.295547Z",
+  "updated_at": "2026-12-03T22:59:40.729914Z",
+  "grammar_type_id": "d1366f5d-6df2-4e60-9f46-152756a55890",
+  "category_id": "161cf321-4790-4fd0-99e3-d785eb4dbb81",
+  "subcategory_id": "ef402991-18e8-4b1e-b96f-700c52d2d062",
+  "statement": "They <u>are skating</u>.",
+  "image_asset_id": "dc2a3fb3-242b-4d3a-8f28-08343e1fa852",
+  "sort_order": 9,
+  "word_choice": [
+    "are skating",
+    "is skating",
+    "am skating"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

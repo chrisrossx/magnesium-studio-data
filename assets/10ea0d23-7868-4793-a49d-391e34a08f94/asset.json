@@ -1,0 +1,26 @@
+{
+  "schema_version": 6,
+  "id": "10ea0d23-7868-4793-a49d-391e34a08f94",
+  "created_at": "2026-12-03T22:49:35.477118Z",
+  "updated_at": "2026-12-03T22:49:35.477118Z",
+  "title": "lite_ios_dark",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "lite_ios_dark.png",
+  "media": {
+    "mime_type": "image/png",
+    "format": "png",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 49209,
+    "sha256": "316e9f05c66b6085dce245cee1320b0b629c4bd5d2cc5431d7ad01845926dd71",
+    "color_profile": "IEC 61966-2.1 Default RGB colour space - sRGB",
+    "exif": {}
+  }
+}

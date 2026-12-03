@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "53cb2dfa-477b-4ee0-b3f5-a407408e08bb",
+  "created_at": "2026-12-03T22:49:36.411342Z",
+  "updated_at": "2026-12-03T22:49:36.411342Z",
+  "grammar_type_id": "d67eac31-a69f-47dd-abee-ec73effcc8cd",
+  "category_id": "086f787c-82d3-4334-bf1a-49a13e5bbe6c",
+  "subcategory_id": "f95ebac4-1798-4c18-b243-07e863ef98d6",
+  "statement": "Yesterday, they <u>listened</u> to music.",
+  "image_asset_id": "196ca175-f37e-43c8-881b-45f71757ce1f",
+  "sort_order": 3,
+  "word_choice": [
+    "listened",
+    "listens",
+    "listening"
+  ],
+  "audio_text": null,
+  "audio_ref": null,
+  "audio_dirty": false
+}

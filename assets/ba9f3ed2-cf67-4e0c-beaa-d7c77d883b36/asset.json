@@ -1,0 +1,26 @@
+{
+  "schema_version": 6,
+  "id": "ba9f3ed2-cf67-4e0c-beaa-d7c77d883b36",
+  "created_at": "2026-12-03T22:49:35.187909Z",
+  "updated_at": "2026-12-03T22:49:35.187909Z",
+  "title": "i_am_crying",
+  "creator": null,
+  "vendor": null,
+  "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
+  "reference": null,
+  "acquired_at": "2026-12-03",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "i_am_crying.webp",
+  "media": {
+    "mime_type": "image/webp",
+    "format": "webp",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 22224,
+    "sha256": "dbfb51ea4e41021b85e6aa108dec27bd9faea2a428fb469349604eaae201e9b8",
+    "color_profile": null,
+    "exif": {}
+  }
+}
