@@ -1,5 +1,5 @@
 {
-  "schema_version": 8,
+  "schema_version": 9,
   "id": "690f1d76-55e7-4416-966e-a815559ccc57",
   "created_at": "2026-12-03T22:49:36.255201Z",
   "updated_at": "2026-12-03T22:59:18.435818Z",
@@ -16,5 +16,7 @@
   ],
   "audio_text": null,
   "audio_refs": [],
-  "audio_dirty": false
+  "audio_dirty": false,
+  "image_dirty": false,
+  "word_choice_dirty": false
 }
