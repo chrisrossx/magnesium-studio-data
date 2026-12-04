@@ -1,5 +1,5 @@
 {
-  "schema_version": 7,
+  "schema_version": 8,
   "id": "6f3ad6c9-236e-4050-b3c7-7e9bf6feb633",
   "created_at": "2026-12-03T22:49:36.355185Z",
   "updated_at": "2026-12-03T22:49:36.355185Z",
@@ -15,6 +15,6 @@
     "chairs"
   ],
   "audio_text": null,
-  "audio_ref": null,
+  "audio_refs": [],
   "audio_dirty": false
 }

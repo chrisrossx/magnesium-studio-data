@@ -1,5 +1,5 @@
 {
-  "schema_version": 7,
+  "schema_version": 8,
   "id": "71a3477e-bdaa-4bcb-93ac-7866e3783fde",
   "created_at": "2026-12-03T22:49:35.902422Z",
   "updated_at": "2026-12-03T22:49:35.902422Z",
@@ -15,6 +15,6 @@
     "He does"
   ],
   "audio_text": null,
-  "audio_ref": null,
+  "audio_refs": [],
   "audio_dirty": false
 }

@@ -1,5 +1,5 @@
 {
-  "schema_version": 7,
+  "schema_version": 8,
   "id": "e88d7ea0-7f33-4502-9b8e-bf2afa700b9e",
   "created_at": "2026-12-03T22:49:35.792176Z",
   "updated_at": "2026-12-03T22:53:03.483835Z",
@@ -15,6 +15,6 @@
     "They"
   ],
   "audio_text": null,
-  "audio_ref": null,
+  "audio_refs": [],
   "audio_dirty": false
 }

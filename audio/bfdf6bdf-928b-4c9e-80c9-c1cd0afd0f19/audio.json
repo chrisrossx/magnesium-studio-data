@@ -1,9 +1,10 @@
 {
-  "schema_version": 7,
+  "schema_version": 8,
   "id": "bfdf6bdf-928b-4c9e-80c9-c1cd0afd0f19",
   "created_at": "2026-12-03T23:50:48.604981Z",
   "updated_at": "2026-12-03T23:50:48.604981Z",
   "title": "Audio — He is riding his new bike.",
+  "voice": null,
   "voice_text": "He is riding his new bike.",
   "source_card_id": "725adb58-35f5-4c3b-a9f1-d2ac248e9cd7",
   "notes": null,

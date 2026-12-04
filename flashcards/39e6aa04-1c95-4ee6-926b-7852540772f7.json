@@ -1,5 +1,5 @@
 {
-  "schema_version": 7,
+  "schema_version": 8,
   "id": "39e6aa04-1c95-4ee6-926b-7852540772f7",
   "created_at": "2026-12-03T22:49:36.021743Z",
   "updated_at": "2026-12-03T22:49:36.021743Z",
@@ -15,6 +15,6 @@
     "Were we"
   ],
   "audio_text": null,
-  "audio_ref": null,
+  "audio_refs": [],
   "audio_dirty": false
 }

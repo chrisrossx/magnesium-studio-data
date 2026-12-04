@@ -1,5 +1,5 @@
 {
-  "schema_version": 7,
+  "schema_version": 8,
   "id": "a5f8816c-ac4c-4837-ade3-25155400dba4",
   "created_at": "2026-12-03T22:49:36.435322Z",
   "updated_at": "2026-12-03T23:00:22.289273Z",
@@ -15,6 +15,6 @@
     "buying"
   ],
   "audio_text": null,
-  "audio_ref": null,
+  "audio_refs": [],
   "audio_dirty": false
 }
