@@ -1,0 +1,18 @@
+{
+  "schema_version": 6,
+  "id": "bfdf6bdf-928b-4c9e-80c9-c1cd0afd0f19",
+  "created_at": "2026-12-03T23:50:48.604981Z",
+  "updated_at": "2026-12-03T23:50:48.604981Z",
+  "title": "Audio — He is riding his new bike.",
+  "voice_text": "He is riding his new bike.",
+  "source_card_id": "725adb58-35f5-4c3b-a9f1-d2ac248e9cd7",
+  "notes": null,
+  "generated_at": "2026-12-03T23:50:48.604742Z",
+  "media": {
+    "mime_type": "audio/aac",
+    "format": "aac",
+    "byte_size": 21635,
+    "sha256": "076df818bce2962867a894516cfb3d0c73cd682c93bf1bb66d8e975ac6e3117c",
+    "duration_ms": 1792
+  }
+}
