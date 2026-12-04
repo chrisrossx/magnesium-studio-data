@@ -1,11 +1,10 @@
 {
-  "schema_version": 6,
+  "schema_version": 7,
   "id": "3ad21baa-78d5-46e5-9fc4-e27369403043",
   "created_at": "2026-12-03T22:49:34.175821Z",
   "updated_at": "2026-12-03T22:49:34.175821Z",
   "title": "i_did_003",
   "creator": null,
-  "vendor": null,
   "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
   "reference": null,
   "acquired_at": "2026-12-03",

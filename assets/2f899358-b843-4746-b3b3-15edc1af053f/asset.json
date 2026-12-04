@@ -1,11 +1,10 @@
 {
-  "schema_version": 6,
+  "schema_version": 7,
   "id": "2f899358-b843-4746-b3b3-15edc1af053f",
   "created_at": "2026-12-03T22:49:35.468920Z",
   "updated_at": "2026-12-03T22:49:35.468920Z",
   "title": "adaptive",
   "creator": null,
-  "vendor": null,
   "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
   "reference": null,
   "acquired_at": "2026-12-03",

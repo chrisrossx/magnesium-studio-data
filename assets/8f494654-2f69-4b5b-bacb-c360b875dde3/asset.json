@@ -1,11 +1,10 @@
 {
-  "schema_version": 6,
+  "schema_version": 7,
   "id": "8f494654-2f69-4b5b-bacb-c360b875dde3",
   "created_at": "2026-12-03T22:49:34.162536Z",
   "updated_at": "2026-12-03T22:49:34.162536Z",
   "title": "you_were_012",
   "creator": null,
-  "vendor": null,
   "license_ref": "df82891a-4ae2-4d6e-ab09-117a3eed6e65",
   "reference": null,
   "acquired_at": "2026-12-03",
