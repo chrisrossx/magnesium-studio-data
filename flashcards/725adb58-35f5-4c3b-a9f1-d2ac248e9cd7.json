@@ -2,7 +2,7 @@
   "schema_version": 9,
   "id": "725adb58-35f5-4c3b-a9f1-d2ac248e9cd7",
   "created_at": "2026-12-03T22:49:35.929180Z",
-  "updated_at": "2026-12-04T00:11:37.181554Z",
+  "updated_at": "2026-12-06T21:43:22.583791Z",
   "grammar_type_id": "5c21c62c-4617-4fb8-ace7-edbd8e95efe2",
   "category_id": "af86b7a6-2fe8-4be4-ad10-55fe109dded5",
   "subcategory_id": "717f2055-640d-4b7a-9046-acac6b30967f",
@@ -15,12 +15,7 @@
     "He did"
   ],
   "audio_text": null,
-  "audio_refs": [
-    {
-      "voice": null,
-      "audio_id": "bfdf6bdf-928b-4c9e-80c9-c1cd0afd0f19"
-    }
-  ],
+  "audio_refs": [],
   "audio_dirty": false,
   "image_dirty": false,
   "word_choice_dirty": false
