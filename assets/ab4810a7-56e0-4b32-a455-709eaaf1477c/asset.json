@@ -1,0 +1,25 @@
+{
+  "schema_version": 9,
+  "id": "ab4810a7-56e0-4b32-a455-709eaaf1477c",
+  "created_at": "2026-12-07T03:50:08.902789Z",
+  "updated_at": "2026-12-07T03:50:16.762241Z",
+  "title": "he20",
+  "creator": "firefly",
+  "license_ref": "e6549414-94af-4c32-aede-18466c3cef25",
+  "reference": null,
+  "acquired_at": "2026-12-06",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "he20.png",
+  "media": {
+    "mime_type": "image/png",
+    "format": "png",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 2197741,
+    "sha256": "20f2c2712280b742cee61b4d36518e03d8d91984bd144b1adf92e3d0d815b96b",
+    "color_profile": null,
+    "exif": {}
+  }
+}

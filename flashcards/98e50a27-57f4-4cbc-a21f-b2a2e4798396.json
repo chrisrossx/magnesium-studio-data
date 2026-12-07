@@ -1,0 +1,22 @@
+{
+  "schema_version": 9,
+  "id": "98e50a27-57f4-4cbc-a21f-b2a2e4798396",
+  "created_at": "2026-12-06T21:36:28.380470Z",
+  "updated_at": "2026-12-07T04:22:28.045758Z",
+  "grammar_type_id": "34a4bdd3-b14f-4d29-b49d-ecebe931bacf",
+  "category_id": "a76c0f7d-b66a-4ead-a0ff-f0b78f786f7f",
+  "subcategory_id": "731ba7ec-c880-4d6c-99d0-1d53df9db641",
+  "statement": "<u>He</u> plays basketball.",
+  "image_asset_id": "d82a591f-aaa8-43ec-aa94-97afa44c1cda",
+  "sort_order": 40,
+  "word_choice": [
+    "He",
+    "She",
+    "I"
+  ],
+  "audio_text": null,
+  "audio_refs": [],
+  "audio_dirty": false,
+  "image_dirty": false,
+  "word_choice_dirty": false
+}

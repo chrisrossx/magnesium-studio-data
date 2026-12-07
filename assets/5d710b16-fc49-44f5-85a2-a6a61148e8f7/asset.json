@@ -1,0 +1,25 @@
+{
+  "schema_version": 9,
+  "id": "5d710b16-fc49-44f5-85a2-a6a61148e8f7",
+  "created_at": "2026-12-07T04:46:09.860487Z",
+  "updated_at": "2026-12-07T04:46:15.623918Z",
+  "title": "he23",
+  "creator": "firefly",
+  "license_ref": "e6549414-94af-4c32-aede-18466c3cef25",
+  "reference": null,
+  "acquired_at": "2026-12-06",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "he23.png",
+  "media": {
+    "mime_type": "image/png",
+    "format": "png",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 1538651,
+    "sha256": "8005bc300cd49ac35dc2df042f66861a0e7f9b73f40896b15e8b0abeb2fedc4d",
+    "color_profile": null,
+    "exif": {}
+  }
+}

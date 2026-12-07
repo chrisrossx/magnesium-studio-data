@@ -1,0 +1,22 @@
+{
+  "schema_version": 9,
+  "id": "888c191d-ac1e-4339-9593-040f596ce9af",
+  "created_at": "2026-12-06T21:36:27.974693Z",
+  "updated_at": "2026-12-07T04:51:34.410298Z",
+  "grammar_type_id": "34a4bdd3-b14f-4d29-b49d-ecebe931bacf",
+  "category_id": "a76c0f7d-b66a-4ead-a0ff-f0b78f786f7f",
+  "subcategory_id": "731ba7ec-c880-4d6c-99d0-1d53df9db641",
+  "statement": "<u>He</u> went camping.",
+  "image_asset_id": "1b524816-c0f5-4e47-bc9b-5195554532c7",
+  "sort_order": 33,
+  "word_choice": [
+    "He",
+    "She",
+    "They"
+  ],
+  "audio_text": null,
+  "audio_refs": [],
+  "audio_dirty": false,
+  "image_dirty": false,
+  "word_choice_dirty": false
+}

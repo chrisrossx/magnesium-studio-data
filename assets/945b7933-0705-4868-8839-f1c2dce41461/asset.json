@@ -1,0 +1,25 @@
+{
+  "schema_version": 9,
+  "id": "945b7933-0705-4868-8839-f1c2dce41461",
+  "created_at": "2026-12-07T04:19:21.434871Z",
+  "updated_at": "2026-12-07T04:19:25.760562Z",
+  "title": "he49",
+  "creator": "firefly",
+  "license_ref": "e6549414-94af-4c32-aede-18466c3cef25",
+  "reference": null,
+  "acquired_at": "2026-12-06",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "he49.png",
+  "media": {
+    "mime_type": "image/png",
+    "format": "png",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 1930050,
+    "sha256": "ac9a12a39140c270ca0b5bc7d0622c236fa53f275a58febce6a34ad785aff055",
+    "color_profile": null,
+    "exif": {}
+  }
+}

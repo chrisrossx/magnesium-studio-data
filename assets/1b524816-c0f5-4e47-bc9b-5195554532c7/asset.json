@@ -1,0 +1,25 @@
+{
+  "schema_version": 9,
+  "id": "1b524816-c0f5-4e47-bc9b-5195554532c7",
+  "created_at": "2026-12-07T04:51:33.240922Z",
+  "updated_at": "2026-12-07T04:51:37.739689Z",
+  "title": "he34",
+  "creator": "firefly",
+  "license_ref": "e6549414-94af-4c32-aede-18466c3cef25",
+  "reference": null,
+  "acquired_at": "2026-12-06",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "he34.png",
+  "media": {
+    "mime_type": "image/png",
+    "format": "png",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 1885908,
+    "sha256": "1a373bdd405ecc31bd381851b3039f3bf6722bb678a8a9c3d11aae58c8d3ecd7",
+    "color_profile": null,
+    "exif": {}
+  }
+}

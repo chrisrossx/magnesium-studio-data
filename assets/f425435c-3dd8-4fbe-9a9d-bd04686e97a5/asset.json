@@ -1,0 +1,25 @@
+{
+  "schema_version": 9,
+  "id": "f425435c-3dd8-4fbe-9a9d-bd04686e97a5",
+  "created_at": "2026-12-07T04:49:53.995362Z",
+  "updated_at": "2026-12-07T04:50:10.392736Z",
+  "title": "he37",
+  "creator": "firefly",
+  "license_ref": "e6549414-94af-4c32-aede-18466c3cef25",
+  "reference": null,
+  "acquired_at": "2026-12-06",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "he37.png",
+  "media": {
+    "mime_type": "image/png",
+    "format": "png",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 1962184,
+    "sha256": "108f87f9ca8c0aae827567747bbeeed93e4f12862a4c9b6dfafd63f2ec5ec390",
+    "color_profile": null,
+    "exif": {}
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 9,
+  "id": "bc6cf780-fe03-4fb2-b1f4-e2c275f3bdf5",
+  "created_at": "2026-12-07T04:48:11.338127Z",
+  "updated_at": "2026-12-07T04:48:15.070157Z",
+  "title": "he31",
+  "creator": "firefly",
+  "license_ref": "e6549414-94af-4c32-aede-18466c3cef25",
+  "reference": null,
+  "acquired_at": "2026-12-06",
+  "expires_at": null,
+  "source_url": null,
+  "notes": null,
+  "original_filename": "he31.png",
+  "media": {
+    "mime_type": "image/png",
+    "format": "png",
+    "width": 1024,
+    "height": 1024,
+    "byte_size": 1616038,
+    "sha256": "b9bd08ed74e13466ad7cf5b9b66ff177e1a421e49556448d5532a78325af033d",
+    "color_profile": null,
+    "exif": {}
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 9,
+  "id": "af73cf9d-064b-4035-8ecf-03425297cf5b",
+  "created_at": "2026-12-06T21:36:27.136041Z",
+  "updated_at": "2026-12-07T03:50:09.788620Z",
+  "grammar_type_id": "34a4bdd3-b14f-4d29-b49d-ecebe931bacf",
+  "category_id": "a76c0f7d-b66a-4ead-a0ff-f0b78f786f7f",
+  "subcategory_id": "731ba7ec-c880-4d6c-99d0-1d53df9db641",
+  "statement": "<u>He</u> is climbing a tree.",
+  "image_asset_id": "ab4810a7-56e0-4b32-a455-709eaaf1477c",
+  "sort_order": 19,
+  "word_choice": [
+    "He",
+    "It",
+    "They"
+  ],
+  "audio_text": null,
+  "audio_refs": [],
+  "audio_dirty": false,
+  "image_dirty": false,
+  "word_choice_dirty": false
+}

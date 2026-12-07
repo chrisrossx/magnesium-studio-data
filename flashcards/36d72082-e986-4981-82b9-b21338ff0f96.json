@@ -1,0 +1,22 @@
+{
+  "schema_version": 9,
+  "id": "36d72082-e986-4981-82b9-b21338ff0f96",
+  "created_at": "2026-12-06T21:36:27.436515Z",
+  "updated_at": "2026-12-07T04:46:42.975990Z",
+  "grammar_type_id": "34a4bdd3-b14f-4d29-b49d-ecebe931bacf",
+  "category_id": "a76c0f7d-b66a-4ead-a0ff-f0b78f786f7f",
+  "subcategory_id": "731ba7ec-c880-4d6c-99d0-1d53df9db641",
+  "statement": "<u>He</u> has a backpack.",
+  "image_asset_id": "2dd1e819-3eb7-488b-807d-908cb3723c19",
+  "sort_order": 24,
+  "word_choice": [
+    "He",
+    "I",
+    "They"
+  ],
+  "audio_text": null,
+  "audio_refs": [],
+  "audio_dirty": false,
+  "image_dirty": false,
+  "word_choice_dirty": false
+}

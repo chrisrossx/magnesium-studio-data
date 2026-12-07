@@ -1,0 +1,22 @@
+{
+  "schema_version": 9,
+  "id": "95ab3e20-9b66-49ec-8118-5ecab22b8ea4",
+  "created_at": "2026-12-06T21:36:28.322055Z",
+  "updated_at": "2026-12-07T04:22:54.694888Z",
+  "grammar_type_id": "34a4bdd3-b14f-4d29-b49d-ecebe931bacf",
+  "category_id": "a76c0f7d-b66a-4ead-a0ff-f0b78f786f7f",
+  "subcategory_id": "731ba7ec-c880-4d6c-99d0-1d53df9db641",
+  "statement": "<u>He</u> likes pizza.",
+  "image_asset_id": "407f2e1a-0299-4201-87df-6e1e66e58b65",
+  "sort_order": 39,
+  "word_choice": [
+    "He",
+    "It",
+    "They"
+  ],
+  "audio_text": null,
+  "audio_refs": [],
+  "audio_dirty": false,
+  "image_dirty": false,
+  "word_choice_dirty": false
+}

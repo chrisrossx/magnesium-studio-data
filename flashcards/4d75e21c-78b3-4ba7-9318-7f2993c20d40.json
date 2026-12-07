@@ -1,0 +1,22 @@
+{
+  "schema_version": 9,
+  "id": "4d75e21c-78b3-4ba7-9318-7f2993c20d40",
+  "created_at": "2026-12-06T21:36:28.565518Z",
+  "updated_at": "2026-12-07T04:21:04.025114Z",
+  "grammar_type_id": "34a4bdd3-b14f-4d29-b49d-ecebe931bacf",
+  "category_id": "a76c0f7d-b66a-4ead-a0ff-f0b78f786f7f",
+  "subcategory_id": "731ba7ec-c880-4d6c-99d0-1d53df9db641",
+  "statement": "<u>He</u> waters the flowers.",
+  "image_asset_id": "c5783431-49b8-4f78-9f28-c7060801526c",
+  "sort_order": 43,
+  "word_choice": [
+    "He",
+    "She",
+    "They"
+  ],
+  "audio_text": null,
+  "audio_refs": [],
+  "audio_dirty": false,
+  "image_dirty": false,
+  "word_choice_dirty": false
+}

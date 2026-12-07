@@ -1,0 +1,22 @@
+{
+  "schema_version": 9,
+  "id": "11842fb5-0feb-46e4-8d4b-474959e77aab",
+  "created_at": "2026-12-06T21:36:27.738581Z",
+  "updated_at": "2026-12-07T04:47:58.992733Z",
+  "grammar_type_id": "34a4bdd3-b14f-4d29-b49d-ecebe931bacf",
+  "category_id": "a76c0f7d-b66a-4ead-a0ff-f0b78f786f7f",
+  "subcategory_id": "731ba7ec-c880-4d6c-99d0-1d53df9db641",
+  "statement": "<u>He</u> has a sandwich.",
+  "image_asset_id": "b6f2e5da-8995-4b0d-889e-50f45f2130ce",
+  "sort_order": 29,
+  "word_choice": [
+    "He",
+    "They",
+    "I"
+  ],
+  "audio_text": null,
+  "audio_refs": [],
+  "audio_dirty": false,
+  "image_dirty": false,
+  "word_choice_dirty": false
+}
